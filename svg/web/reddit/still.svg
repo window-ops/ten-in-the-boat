@@ -1,0 +1,81 @@
+<svg viewBox="0 0 160 90" xmlns="http://www.w3.org/2000/svg">
+                                        <defs>
+                                          <linearGradient id="rdv-sky" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0" stop-color="#a7b0b8"></stop>
+                                            <stop offset="1" stop-color="#cdd2d6"></stop>
+                                          </linearGradient>
+                                        </defs>
+                                        <rect x="0" y="0" width="160" height="90" fill="url(#rdv-sky)"></rect>
+                                        <rect x="0" y="24" width="30" height="10" fill="#4f4540"></rect>
+                                        <rect x="0" y="33" width="30" height="1.2" fill="#3d3530"></rect>
+                                        <rect x="0" y="34" width="30" height="28" fill="#8a5a44"></rect>
+                                        <rect x="5.3" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="5.3" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="20.3" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="20.3" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="30" y="25" width="28" height="9" fill="#4f4540"></rect>
+                                        <rect x="30" y="33" width="28" height="1.2" fill="#3d3530"></rect>
+                                        <rect x="30" y="34" width="28" height="28" fill="#cdbf9f"></rect>
+                                        <rect x="34.8" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="34.8" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="48.8" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="48.8" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="58" y="23" width="34" height="11" fill="#4f4540"></rect>
+                                        <rect x="58" y="33" width="34" height="1.2" fill="#3d3530"></rect>
+                                        <rect x="58" y="34" width="34" height="28" fill="#9b6a4f"></rect>
+                                        <rect x="61.47" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="61.47" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="72.8" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="72.8" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="84.13" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="84.13" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="92" y="25" width="32" height="9" fill="#4f4540"></rect>
+                                        <rect x="92" y="33" width="32" height="1.2" fill="#3d3530"></rect>
+                                        <rect x="92" y="34" width="32" height="28" fill="#c3b8a2"></rect>
+                                        <rect x="95.13" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="95.13" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="105.8" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="105.8" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="116.47" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="116.47" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="124" y="24" width="36" height="10" fill="#4f4540"></rect>
+                                        <rect x="124" y="33" width="36" height="1.2" fill="#3d3530"></rect>
+                                        <rect x="124" y="34" width="36" height="28" fill="#865743"></rect>
+                                        <rect x="127.8" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="127.8" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="139.8" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="139.8" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="151.8" y="38" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="151.8" y="49" width="4.4" height="6" fill="#dde1e4" opacity="0.85"></rect>
+                                        <rect x="12" y="18" width="3.2" height="7" fill="#5a4a40"></rect>
+                                        <rect x="74" y="17" width="3.2" height="7" fill="#5a4a40"></rect>
+                                        <rect x="140" y="18" width="3.2" height="7" fill="#5a4a40"></rect>
+                                        <rect x="0" y="61" width="160" height="29" fill="#7d7b77"></rect>
+                                        <ellipse cx="118" cy="78" rx="17" ry="3.2" fill="#a3abb2" opacity="0.85"></ellipse>
+                                        <rect x="102.45" y="8" width="1.1" height="46" fill="#eceeee"></rect>
+                                        <circle cx="103" cy="7.6" r="1.1" fill="#d8b24a"></circle>
+                                        <rect x="84" y="50" width="38" height="11" fill="#e9752b" opacity="0.9"></rect>
+                                        <path d="M84 52.75 H122 M84 55.5 H122 M84 58.25 H122" stroke="#f6f6f4" stroke-width="0.6" opacity="0.8"></path>
+                                        <rect x="84.0" y="50" width="0.7" height="11" fill="#c9ccce"></rect>
+                                        <rect x="90.217" y="50" width="0.7" height="11" fill="#c9ccce"></rect>
+                                        <rect x="96.433" y="50" width="0.7" height="11" fill="#c9ccce"></rect>
+                                        <rect x="102.65" y="50" width="0.7" height="11" fill="#c9ccce"></rect>
+                                        <rect x="108.867" y="50" width="0.7" height="11" fill="#c9ccce"></rect>
+                                        <rect x="115.083" y="50" width="0.7" height="11" fill="#c9ccce"></rect>
+                                        <rect x="121.3" y="50" width="0.7" height="11" fill="#c9ccce"></rect>
+                                        <path d="M8 90 C10 72 22 66 40 64 C58 66 70 72 72 90 Z" fill="#1f3550"></path>
+                                        <path d="M33 64.5 L40 74 L47 64.5 Z" fill="#f2f2f0"></path>
+                                        <path d="M38.8 67 L41.2 67 L42 78 L40 81 L38 78 Z" fill="#7a1f2b"></path>
+                                        <rect x="34.5" y="55" width="11" height="11" rx="3" fill="#d9a88a"></rect>
+                                        <ellipse cx="26.5" cy="42" rx="2.6" ry="4.2" fill="#d8a587"></ellipse>
+                                        <ellipse cx="53.5" cy="42" rx="2.6" ry="4.2" fill="#d8a587"></ellipse>
+                                        <ellipse cx="40" cy="41" rx="13.5" ry="17" fill="#e3b597"></ellipse>
+                                        <path d="M26.5 37 C26 24 34 21 41 21.5 C49 22 55 26 53.5 37 C51 31 47 28.5 40.5 28.8 C34 29 29 31 26.5 37 Z" fill="#6a523f"></path>
+                                        <path d="M32 36 Q35 34.6 37.6 35.8 M42.4 35.8 Q45 34.6 48 36" stroke="#5b4535" stroke-width="1.1" fill="none" stroke-linecap="round"></path>
+                                        <ellipse cx="35" cy="39.6" rx="1.2" ry="1.4" fill="#2b2622"></ellipse>
+                                        <ellipse cx="45" cy="39.6" rx="1.2" ry="1.4" fill="#2b2622"></ellipse>
+                                        <path d="M40 41 L39 46.4 L41.2 46.6" stroke="#c38f72" stroke-width="0.8" fill="none" stroke-linecap="round"></path>
+                                        <path d="M34.6 50 Q40 54.4 45.4 50" stroke="#8c4a3e" stroke-width="1.2" fill="none" stroke-linecap="round"></path>
+                                        <path d="M12.5 72.5 C16.5 71.2 21.5 72.4 24.5 75.6 C19.5 80.5 15 85.5 12.2 90 L0 90 L0 82.5 C3.8 78.8 8 75.2 12.5 72.5 Z" fill="#1a2e48"></path>
+                                        <path d="M15.5 74.6 C11.5 77.8 6.8 82.2 3.2 86.8" stroke="#2c4566" stroke-width="0.9" fill="none" stroke-linecap="round"></path>
+                                      </svg>

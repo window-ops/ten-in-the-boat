@@ -1,0 +1,5 @@
+/* Ten in the Boat, notes styles: what the notes pages add to Keep the Life's. */
+/* the summary has no pictures, so each chapter takes the full width */
+.sm-item {
+  grid-template-columns: minmax(0, 1fr);
+}

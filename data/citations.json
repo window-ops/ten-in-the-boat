@@ -1,0 +1,2709 @@
+{
+  "accessed": "23-12-2026",
+  "about": "Sources for facts and references in Ten in the Boat, keyed by the id of the reply or narration block they support; n is the marker number, counted through the whole story.",
+  "citations": [
+    {
+      "id": "c1-s1-l7",
+      "section": "The number 12",
+      "speaker": "Andrew",
+      "excerpt": "The Schengen Area and then as we neared Britain, Schengen plus Britain.",
+      "chapter": 1,
+      "claim": "The Schengen Area has 29 member countries without checks at their common borders; Romania and Bulgaria became full members on 1 January 2025. The United Kingdom has never been part of it.",
+      "sources": [
+        {
+          "title": "Schengen area",
+          "publisher": "Council of the European Union",
+          "url": "https://www.consilium.europa.eu/en/policies/schengen-area/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Schengen Area",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Schengen_Area",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 1
+    },
+    {
+      "id": "c1-s2-l3",
+      "section": "The Home Office towers",
+      "speaker": "Andrew",
+      "excerpt": "As a reference, just like the Not Tonight game except that rather than being threatened to",
+      "chapter": 1,
+      "claim": "Not Tonight (PanicBarn, 2018) is set in an alternative post-Brexit Britain where a far-right government strips citizenship from people with ancestors from EU countries; the player works as a bouncer to delay deportation.",
+      "sources": [
+        {
+          "title": "Not Tonight (video game)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Not_Tonight_(video_game)",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "'Not Tonight' makes you a bouncer in post-Brexit Britain",
+          "publisher": "Engadget",
+          "url": "https://engadget.com/2018/03/29/not-tonight-post-brexit-bouncer-game",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 2
+    },
+    {
+      "id": "c1-s2-l3",
+      "section": "The Home Office towers",
+      "speaker": "Andrew",
+      "excerpt": "As a reference, just like the Not Tonight game except that rather than being threatened to",
+      "chapter": 1,
+      "claim": "The hostile environment policy is a set of Home Office measures meant to make staying in the UK difficult for people without leave to remain; it was announced by Theresa May in a Telegraph interview in May 2012.",
+      "sources": [
+        {
+          "title": "Hostile environment policy",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Home_Office_hostile_environment_policy",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Ten years of the hostile environment",
+          "publisher": "King's College London",
+          "url": "https://www.kcl.ac.uk/ten-years-of-the-hostile-environment-resistance-refuge-and-the-role-of-cities-in-the-asylum-journey",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 3
+    },
+    {
+      "id": "c1-s6-l22",
+      "section": "Being here",
+      "speaker": "Erin",
+      "excerpt": "I hand people over to them most weeks in the summer. Border Force is the Home Office. Did ",
+      "chapter": 1,
+      "claim": "Border Force is a law enforcement command within the Home Office.",
+      "sources": [
+        {
+          "title": "Border Force: about us",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/organisations/border-force/about",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 4
+    },
+    {
+      "id": "c1-s6-l25",
+      "section": "Being here",
+      "speaker": "Andrew",
+      "excerpt": "The Home Office is applying abusive policies meant to discourage migration in ways that vi",
+      "chapter": 1,
+      "claim": "Home Office statements have described migrants as abusing or exploiting human rights laws, Article 8 of the European Convention on Human Rights in particular, to avoid deportation.",
+      "sources": [
+        {
+          "title": "Migrants exploiting human rights laws targeted in fresh reforms",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/migrants-exploiting-human-rights-laws-targeted-in-fresh-reforms",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Mahmood: My reforms will save the asylum system for a generation",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/mahmood-myreforms-will-save-the-asylum-system-for-a-generation",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 5
+    },
+    {
+      "id": "c1-s7-l13",
+      "section": "Unparliamentary conduct",
+      "speaker": "Andrew",
+      "excerpt": "The Belgian EU Council President at that time.",
+      "chapter": 1,
+      "claim": "On 24 February 2010, in the European Parliament, Nigel Farage told Herman Van Rompuy, the Belgian first President of the European Council, that he had \"the charisma of a damp rag\" and the appearance of a low-grade bank clerk.",
+      "sources": [
+        {
+          "title": "Van Rompuy insulted in parliament",
+          "publisher": "EUobserver",
+          "url": "https://euobserver.com/75643/van-rompuy-insulted-in-parliament/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "MEP calls EU president 'a damp rag'",
+          "publisher": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/mep-calls-eu-president-a-damp-rag-1.853718",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 6
+    },
+    {
+      "id": "c2-s3-l18",
+      "section": "Calls further apart",
+      "speaker": "Erin",
+      "excerpt": "We've still got bishops sitting in the House of Lords here. I always thought of them as ol",
+      "chapter": 2,
+      "claim": "26 Church of England archbishops and bishops sit in the House of Lords as the Lords Spiritual; five sees (Canterbury, York, London, Durham, Winchester) have seats ex officio.",
+      "sources": [
+        {
+          "title": "Lords Spiritual (Women) Act 2015, explanatory notes",
+          "publisher": "legislation.gov.uk",
+          "url": "https://www.legislation.gov.uk/ukpga/2015/18/notes/division/3/index.htm",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Lords Spiritual",
+          "publisher": "Church of England in Parliament",
+          "url": "https://churchinparliament.org/about-the-lords-spiritual",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 7
+    },
+    {
+      "id": "c2-s7-l1",
+      "section": "Harap-Alb",
+      "speaker": "Andrew",
+      "excerpt": "Harap-Alb means White Slave, a slave in noble condition.",
+      "chapter": 2,
+      "claim": "Povestea lui Harap-Alb is a fairy tale by Ion Creangă, published in Convorbiri literare in 1877. The Green Emperor, the Red Emperor and the Bald Man (Spânul) are its characters.",
+      "sources": [
+        {
+          "title": "Harap Alb",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harap_Alb",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Harap Alb (first publication)",
+          "publisher": "Inventaire / Wikidata",
+          "url": "https://inventaire.io/entity/wd:Q12738408",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 8
+    },
+    {
+      "id": "c2-s7-l32",
+      "section": "Harap-Alb",
+      "speaker": "Erin",
+      "excerpt": "We had Henry the Eighth for that. He did it to two of his wives.",
+      "chapter": 2,
+      "claim": "Henry VIII had two of his six wives beheaded: Anne Boleyn in May 1536 and Catherine Howard in February 1542.",
+      "sources": [
+        {
+          "title": "Who were Henry VIII's wives?",
+          "publisher": "Royal Museums Greenwich",
+          "url": "https://www.rmg.co.uk/stories/topics/who-were-henry-viiis-wives",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Henry VIII's six wives (teacher's resource)",
+          "publisher": "Historic Royal Palaces",
+          "url": "https://www.hrp.org.uk/media/1229/teach005-factsheet_henry6wives.pdf",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 9
+    },
+    {
+      "id": "c2-s7-l34",
+      "section": "Harap-Alb",
+      "speaker": "Erin",
+      "excerpt": "He had six wives. We learned them at school with a rhyme: divorced, beheaded, died, divorc",
+      "chapter": 2,
+      "claim": "\"Divorce\" is used here in the sense of separation. Henry VIII's marriage to Catherine of Aragon was annulled in 1533 by Thomas Cranmer, Archbishop of Canterbury, after the Pope refused to annul it; the same happened to his marriages to Anne Boleyn and Anne of Cleves.",
+      "sources": [
+        {
+          "title": "Six Wives of Henry VIII",
+          "publisher": "Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/six-wives-henry-viii",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Henry VIII's wives",
+          "publisher": "Royal Museums Greenwich",
+          "url": "https://www.rmg.co.uk/discover/explore/HenryVIIIwives",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Wives of Henry VIII",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wives_of_Henry_VIII",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 10
+    },
+    {
+      "id": "c2-s7-l34",
+      "section": "Harap-Alb",
+      "speaker": "Erin",
+      "excerpt": "He had six wives. We learned them at school with a rhyme: divorced, beheaded, died, divorc",
+      "chapter": 2,
+      "claim": "The Act of Supremacy 1534 declared Henry VIII Supreme Head of the Church of England, ending papal authority in England.",
+      "sources": [
+        {
+          "title": "The dissolution of the monasteries",
+          "publisher": "The National Archives",
+          "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/early-modern/the-dissolution-of-the-monasteries/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Acts of Supremacy",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Acts_of_Supremacy",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 11
+    },
+    {
+      "id": "c2-s9-l19",
+      "section": "Bell",
+      "speaker": "Andrew",
+      "excerpt": "The Esplanada was supposed to be a mixed-use office and commercial center with skyscrapers",
+      "chapter": 2,
+      "claim": "Esplanada was a public-private project by the Hungarian developer TriGránit for a 10.7 ha plot near Piața Unirii in Bucharest, valued at about one billion euros; the developer suspended its activity in April 2011 and the project was cancelled.",
+      "sources": [
+        {
+          "title": "Esplanada City Center",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Esplanada_City_Center",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "TriGranit to start work on Esplanada next year",
+          "publisher": "Ziarul Financiar",
+          "url": "https://www.zf.ro/print/3095198",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Proiectul Esplanada din Bucuresti, abandonat. Dezvoltatorul si-a suspendat activitatea",
+          "publisher": "HotNews",
+          "url": "https://hotnews.ro/proiectul-esplanada-din-bucuresti-abandonat-dezvoltatorul-si-a-suspendat-activitatea-686612",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 12
+    },
+    {
+      "id": "c3-s1",
+      "section": "Gosford Street",
+      "speaker": null,
+      "excerpt": "The residents' association of the Hemlington blocks called the protest after one of their ",
+      "chapter": 3,
+      "claim": "The Windrush scandal broke in 2018: people with the right to live in the UK, mostly from the Caribbean, were wrongly detained, denied rights or threatened with deportation, and at least 83 were wrongly deported.",
+      "sources": [
+        {
+          "title": "Windrush scandal",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Windrush_scandal",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 13
+    },
+    {
+      "id": "c3-s1",
+      "section": "Gosford Street",
+      "speaker": null,
+      "excerpt": "The residents' association of the Hemlington blocks called the protest after one of their ",
+      "chapter": 3,
+      "claim": "From 22 July to 22 August 2013, in the pilot Operation Vaken, Home Office vans in six London boroughs carried the message \"In the UK illegally? Go home or face arrest\".",
+      "sources": [
+        {
+          "title": "Immigration enforcement: Operation Vaken (written statement)",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/speeches/immigration-enforcement-operation-vaken",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "\"Go Home\" vans",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%22Go_Home%22_vans",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 14
+    },
+    {
+      "id": "c3-s1-l1",
+      "section": "Gosford Street",
+      "speaker": "Ilona",
+      "excerpt": "Good morning. My name is Ilona Varga, I live in Tower B at Hemlington, and I taught histor",
+      "chapter": 3,
+      "claim": "Operation Vaken ran in six London boroughs in summer 2013; the Home Office evaluation attributed 60 voluntary departures to it.",
+      "sources": [
+        {
+          "title": "Operation Vaken: evaluation report",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/operation-vaken-evaluation-report",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 15
+    },
+    {
+      "id": "c3-s1-l1",
+      "section": "Gosford Street",
+      "speaker": "Ilona",
+      "excerpt": "Good morning. My name is Ilona Varga, I live in Tower B at Hemlington, and I taught histor",
+      "chapter": 3,
+      "claim": "The Windrush scandal concerned Commonwealth citizens who came to the UK before 1973, many as children, and could not produce papers to prove their right to stay.",
+      "sources": [
+        {
+          "title": "Windrush scandal",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Windrush_scandal",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Spotlight on the Windrush Compensation Scheme",
+          "publisher": "Parliamentary and Health Service Ombudsman",
+          "url": "https://ombudsman.org.uk/publications/spotlight-windrush-compensation-scheme-your-stories-your-rights/introduction",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 16
+    },
+    {
+      "id": "c3-s1-l1",
+      "section": "Gosford Street",
+      "speaker": "Ilona",
+      "excerpt": "Good morning. My name is Ilona Varga, I live in Tower B at Hemlington, and I taught histor",
+      "chapter": 3,
+      "claim": "Napier Barracks, a former MoD site in Folkestone, has housed asylum seekers since September 2020. The Bibby Stockholm barge at Portland Port, Dorset, housed single adult male asylum seekers from August 2023 and left in January 2025.",
+      "sources": [
+        {
+          "title": "Napier Barracks, Folkestone: factsheet",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/asylum-accommodation-napier-barracks-folkestone/napier-barracks-folkestone-factsheet",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Asylum accommodation: Portland Port",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/asylum-accommodation-portland-port",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Bibby Stockholm",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bibby_Stockholm",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 17
+    },
+    {
+      "id": "c3-s1-l1",
+      "section": "Gosford Street",
+      "speaker": "Ilona",
+      "excerpt": "Good morning. My name is Ilona Varga, I live in Tower B at Hemlington, and I taught histor",
+      "chapter": 3,
+      "claim": "Brook House is an immigration removal centre for adult men in the grounds of Gatwick Airport, opened in 2009 and run by Serco for the Home Office.",
+      "sources": [
+        {
+          "title": "Brook House, Gatwick",
+          "publisher": "GOV.UK",
+          "url": "https://gov.uk/immigration-removal-centre/brook-house-gatwick",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Brook House Immigration Removal Centre",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brook_House_Immigration_Removal_Centre",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 18
+    },
+    {
+      "id": "c3-s1-l3",
+      "section": "Gosford Street",
+      "speaker": "Delroy",
+      "excerpt": "Delroy Campbell. I was born at the old General Hospital on Ayresome Green Lane, so the peo",
+      "chapter": 3,
+      "claim": "Middlesbrough General Hospital on Ayresome Green Lane opened in 1879 as the workhouse infirmary; it closed when services moved to James Cook University Hospital and the site was demolished for housing.",
+      "sources": [
+        {
+          "title": "Hospital demolition is finally complete",
+          "publisher": "Gazette Live",
+          "url": "https://www.gazettelive.co.uk/news/local-news/hospital-demolition-is-finally-complete-3832717",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 19
+    },
+    {
+      "id": "c3-s1-l5",
+      "section": "Gosford Street",
+      "speaker": "Jo",
+      "excerpt": "Jo Halliday, Unison, James Cook hospital. Born in Grangetown, so I'm one of yours, lads. I",
+      "chapter": 3,
+      "claim": "On 25 May 2012 Home Secretary Theresa May told The Telegraph that the aim was to create in Britain a really hostile environment for illegal migration.",
+      "sources": [
+        {
+          "title": "What is the hostile environment?",
+          "publisher": "University of Portsmouth",
+          "url": "https://www.port.ac.uk/news-events-and-blogs/blogs/democratic-citizenship/what-is-the-hostile-environment",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Did Labour invent the 'hostile environment'?",
+          "publisher": "Full Fact",
+          "url": "https://fullfact.org/immigration/michael-gove-hostile-environment-labour/",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 20
+    },
+    {
+      "id": "c3-s1-l5",
+      "section": "Gosford Street",
+      "speaker": "Jo",
+      "excerpt": "Jo Halliday, Unison, James Cook hospital. Born in Grangetown, so I'm one of yours, lads. I",
+      "chapter": 3,
+      "claim": "From January 2017 a memorandum of understanding let the Home Office request patients' non-clinical data, such as last known address, from NHS Digital for immigration tracing; it was narrowed in May 2018 and withdrawn in November 2018.",
+      "sources": [
+        {
+          "title": "Memorandum of understanding on data-sharing between NHS Digital and the Home Office",
+          "publisher": "House of Commons Health and Social Care Committee",
+          "url": "https://publications.parliament.uk/pa/cm201719/cmselect/cmhealth/677/67703.htm",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "NHS Digital confirms end of patient data sharing with Home Office",
+          "publisher": "Digital Health",
+          "url": "https://www.digitalhealth.net/2018/11/nhs-digital-patient-data-sharing-home-office-end/",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 21
+    },
+    {
+      "id": "c3-s1-l6",
+      "section": "Gosford Street",
+      "speaker": "Hamid",
+      "excerpt": "Hamid Rahimi, I have the barber's on Parliament Road. I came from Kabul in August 2021, on",
+      "chapter": 3,
+      "claim": "Operation Pitting, the British evacuation from Kabul, ran from 13 to 28 August 2021 and flew out more than 15,000 people.",
+      "sources": [
+        {
+          "title": "Operation Pitting",
+          "publisher": "Imperial War Museums",
+          "url": "https://www.iwm.org.uk/history/contemporary-conflict/afghanistan/operation-pitting",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Final British troops leave Afghanistan after 20-year campaign",
+          "publisher": "Forces News",
+          "url": "https://www.forcesnews.com/news/final-british-troops-leave-afghanistan-after-20-year-campaign",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 22
+    },
+    {
+      "id": "c3-s2-l2",
+      "section": "Seeds from Kaufland",
+      "speaker": "Translator",
+      "excerpt": "Give it here, I'll do it, I translate for the council. He said: my name is Andrei, and I a",
+      "chapter": 3,
+      "claim": "ANAF (Agenția Națională de Administrare Fiscală) is the Romanian tax administration; it collects unpaid debts by garnishing bank accounts through an electronic system.",
+      "sources": [
+        {
+          "title": "Ordinul MFP nr. 1665/2020",
+          "publisher": "ANAF",
+          "url": "https://static.anaf.ro/static/10/Anaf/legislatie/OMFP_1665_2020.pdf",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Datorii la ANAF. Reguli de poprire și sechestru pe contul bancar",
+          "publisher": "Capital",
+          "url": "https://www.capital.ro/datorii-la-anaf-reguli-de-poprire-si-sechestru-pe-contul-bancar-cati-bani-iti-blocheaza-fiscul-in-romania.html",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 23
+    },
+    {
+      "id": "c3-s2-l2",
+      "section": "Seeds from Kaufland",
+      "speaker": "Translator",
+      "excerpt": "Give it here, I'll do it, I translate for the council. He said: my name is Andrei, and I a",
+      "chapter": 3,
+      "claim": "Joseph-Ignace Guillotin proposed decapitation by a simple mechanism on 10 October 1789 as a less painful method; the surgeon Antoine Louis designed the machine, first called louisette, and Tobias Schmidt built it. It was first used on 25 April 1792.",
+      "sources": [
+        {
+          "title": "Joseph-Ignace Guillotin",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Joseph-Ignace_Guillotin",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "The guillotine's first cut",
+          "publisher": "History.com",
+          "url": "https://www.history.com/news/the-guillotines-first-cut",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 24
+    },
+    {
+      "id": "c3-s2-l8",
+      "section": "Seeds from Kaufland",
+      "speaker": "Sorin",
+      "excerpt": "For the English, Kaufland is a big supermarket, German, with shops all over Romania. It's ",
+      "chapter": 3,
+      "claim": "Kaufland, part of the German Schwarz Group, opened its first Romanian store in Bucharest in 2005 and reached 200 stores in Romania in August 2026.",
+      "sources": [
+        {
+          "title": "Kaufland a ajuns la 200 de magazine în România",
+          "publisher": "Revista Biz",
+          "url": "https://www.revistabiz.ro/kaufland-a-ajuns-la-200-de-magazine-in-romania-aduce-promotii-si-reduceri-de-vecini-buni/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Kaufland plănuiește să deschidă în România încă 50 de magazine până în 2030",
+          "publisher": "Economedia",
+          "url": "https://economedia.ro/kaufland-planuieste-sa-deschida-in-romania-inca-50-de-magazine-pana-in-2030.html",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 25
+    },
+    {
+      "id": "c3-s3-l1",
+      "section": "Next question",
+      "speaker": "Pearson",
+      "excerpt": "Good afternoon. My name's Craig Pearson, I manage the reporting centre. I've been asked to",
+      "chapter": 3,
+      "claim": "The government apologised for the Windrush scandal in 2018 and opened the Windrush Compensation Scheme in 2019.",
+      "sources": [
+        {
+          "title": "UK: \"Hostile\" compensation scheme fails Windrush victims",
+          "publisher": "Human Rights Watch",
+          "url": "https://hrw.org/news/2023/04/17/uk-hostile-compensation-scheme-fails-windrush-victims",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 26
+    },
+    {
+      "id": "c3-s3-l11",
+      "section": "Next question",
+      "speaker": "Delroy",
+      "excerpt": "My uncle waited four years for his compensation, and he died before the last payment. How ",
+      "chapter": 3,
+      "claim": "The Windrush Compensation Scheme has been criticised for long delays; by November 2021 about 5% of victims had been paid and 23 eligible claimants had died before payment.",
+      "sources": [
+        {
+          "title": "Windrush scandal",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Windrush_scandal",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Justice denied: reforming the Windrush Compensation Scheme",
+          "publisher": "Age UK",
+          "url": "https://www.ageuk.org.uk/siteassets/documents/reports-and-publications/reports-and-briefings/equality-and-human-rights/id205516-windrush-compensation-report_final.pdf",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 27
+    },
+    {
+      "id": "c3-s3-l21",
+      "section": "Next question",
+      "speaker": "Sorin",
+      "excerpt": "{ro:Altă întrebare!|Another question!} Our minister of justice in 2017 said that dozens of",
+      "chapter": 3,
+      "claim": "Justice Minister Florin Iordache answered journalists' questions about Emergency Ordinance 13 with \"Altă întrebare!\" in January 2017.",
+      "sources": [
+        {
+          "title": "Florin Iordache, \"politicianul anului 2017\"",
+          "publisher": "Adevărul",
+          "url": "https://adevarul.ro/politica/florin-iordache-politicianul-anului-2017-1833707.html",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Florin Iordache",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Florin_Iordache",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Florin Iordache - Alta intrebare?! (cut recording)",
+          "publisher": "The HAHA Channel (YouTube, @thehahachannel563)",
+          "date": "03-02-2017",
+          "url": "https://www.youtube.com/watch?v=WX3fv4s8zKM",
+          "metadata": "yt-dlp",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 28
+    },
+    {
+      "id": "c3-s4-l19",
+      "section": "The intercom",
+      "speaker": "Reporter",
+      "excerpt": "In 2018, a Home Secretary resigned over removal targets she told Parliament didn't exist. ",
+      "chapter": 3,
+      "claim": "Amber Rudd resigned as Home Secretary on 29 April 2018, saying she had inadvertently misled the Home Affairs Committee about targets for removing illegal immigrants.",
+      "sources": [
+        {
+          "title": "Britain's Home Secretary steps down amid row over deportation targets",
+          "publisher": "NPR",
+          "url": "https://www.npr.org/sections/thetwo-way/2018/04/30/606979884/britains-home-secretary-steps-down-amid-row-over-deportation-targets",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Resigning was right, but repair needs to start now",
+          "publisher": "Institute for Government",
+          "url": "https://www.instituteforgovernment.org.uk/article/comment/resigning-was-right-repair-needs-start-now",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 29
+    },
+    {
+      "id": "c4-s3-l11",
+      "section": "Fundeni",
+      "speaker": "Andrew",
+      "excerpt": "The National Fiscal Administration Agency. Deals with taxes, insolvencies...",
+      "chapter": 4,
+      "claim": "Agenția Națională de Administrare Fiscală (ANAF), the Romanian tax administration, under the Ministry of Finance.",
+      "sources": [
+        {
+          "title": "Ordinul MFP nr. 1665/2020",
+          "publisher": "ANAF",
+          "url": "https://static.anaf.ro/static/10/Anaf/legislatie/OMFP_1665_2020.pdf",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 30
+    },
+    {
+      "id": "c4-s4-l11",
+      "section": "Written off",
+      "speaker": "Andrew",
+      "excerpt": "In the context of the simulation, equivalent of SPD in Germany or SPÖ in Austria.",
+      "chapter": 4,
+      "claim": "The Romanian Social Democratic Party (PSD) is a member of the Party of European Socialists, as are the German SPD and the Austrian SPÖ.",
+      "sources": [
+        {
+          "title": "Social Democratic Party (Romania)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Social_Democratic_Party_(Romania)",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Party of European Socialists",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Party_of_European_Socialists",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 31
+    },
+    {
+      "id": "c4-s9-l22",
+      "section": "The basement",
+      "speaker": "Chemist",
+      "excerpt": "They are safe when they are new, dry, with the right charger and a good control board. Her",
+      "chapter": 4,
+      "claim": "In lithium-ion thermal runaway the separator melts, causing an internal short, the flammable electrolyte decomposes, and metal-oxide cathodes release oxygen; heat from one cell can set off its neighbours, with propagation tests needing about 150 °C to start.",
+      "sources": [
+        {
+          "title": "Exploring thermal runaway propagation in Li-ion batteries",
+          "publisher": "NREL / Journal of Power Sources",
+          "url": "https://nrel.gov/docs/fy24osti/87353.pdf",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Pursuing safer batteries: thermal abuse of LiFePO4 cells",
+          "publisher": "University of Sheffield (White Rose)",
+          "url": "https://eprints.whiterose.ac.uk/141067/3/Pursuing_safer_batteries_JPS_final.pdf",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 32
+    },
+    {
+      "id": "c4-s10-l20",
+      "section": "Under water",
+      "speaker": "Chemist",
+      "excerpt": "That was a LiFePO4, iron phosphate, you see it on the label of those boxes. If it had been",
+      "chapter": 4,
+      "claim": "Lithium iron phosphate (LFP) cells release far less oxygen from the cathode and reach lower peak temperatures in thermal runaway than cobalt and nickel cells; the gas they vent is still flammable and toxic.",
+      "sources": [
+        {
+          "title": "Thermal runaway of lithium-ion batteries with different cathode materials",
+          "publisher": "PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10963544",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Pursuing safer batteries: thermal abuse of LiFePO4 cells",
+          "publisher": "University of Sheffield (White Rose)",
+          "url": "https://eprints.whiterose.ac.uk/141067/3/Pursuing_safer_batteries_JPS_final.pdf",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "How safe are lithium iron phosphate batteries?",
+          "publisher": "pv magazine",
+          "url": "https://pv-magazine.com/2024/04/10/how-safe-are-lithium-iron-phosphate-batteries",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 33
+    },
+    {
+      "id": "c5-s3-l1",
+      "section": "Assisted return",
+      "speaker": "Ilona",
+      "excerpt": "Frontex has put out a statement about us. I will read it as it is written. \"The European B",
+      "chapter": 5,
+      "claim": "Frontex is the European Border and Coast Guard Agency, with its headquarters in Warsaw; the statement itself is fiction.",
+      "sources": [
+        {
+          "title": "Our offices",
+          "publisher": "Frontex",
+          "url": "https://frontex.europa.eu/careers/where-we-are/our-offices/",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 34
+    },
+    {
+      "id": "c5-s4-l6",
+      "section": "Altă întrebare",
+      "speaker": "Inês",
+      "excerpt": "Inês, Tower B. My shift at James Cook starts at six tomorrow. Do I go to work, or do I go ",
+      "chapter": 5,
+      "claim": "James Cook University Hospital is Middlesbrough's main hospital, off Marton Road.",
+      "sources": [
+        {
+          "title": "TS3 8PX postcode guide (James Cook University Hospital station, footpath off Marton Road)",
+          "publisher": "Streetlist",
+          "url": "https://www.streetlist.co.uk/ts/ts3/ts3-8/ts3-8px",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 35
+    },
+    {
+      "id": "c5-s4-l10",
+      "section": "Altă întrebare",
+      "speaker": "Sorin",
+      "excerpt": "That one is ours! In 2017 our justice minister passed a decree one evening, and when the j",
+      "chapter": 5,
+      "claim": "On 31 January 2017, in the evening, Justice Minister Florin Iordache announced Emergency Ordinance 13; pressed by journalists about it, he answered \"Altă întrebare!\". He resigned on 9 February 2017 after mass protests.",
+      "sources": [
+        {
+          "title": "Florin Iordache, \"politicianul anului 2017\"",
+          "publisher": "Adevărul",
+          "url": "https://adevarul.ro/politica/florin-iordache-politicianul-anului-2017-1833707.html",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Cinci ani de la OUG 13",
+          "publisher": "Observator",
+          "url": "https://observatornews.ro/politic/cinci-ani-de-la-oug-13-florin-iordache-a-fost-uitat-de-pnl-la-sefia-consiliului-legislativ-cu-un-salariu-lunar-de-4400-456977.html",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Florin Iordache",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Florin_Iordache",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Florin Iordache - Alta intrebare?! (cut recording)",
+          "publisher": "The HAHA Channel (YouTube, @thehahachannel563)",
+          "date": "03-02-2017",
+          "url": "https://www.youtube.com/watch?v=WX3fv4s8zKM",
+          "metadata": "yt-dlp",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 36
+    },
+    {
+      "id": "c5-s4-l26",
+      "section": "Altă întrebare",
+      "speaker": "Raluca",
+      "excerpt": "The Agency takes its obligations under the Charter of Fundamental Rights extremely serious",
+      "chapter": 5,
+      "claim": "Frontex has a Fundamental Rights Officer, a post created after the 2011 amendments to the Frontex Regulation, who publishes annual reports.",
+      "sources": [
+        {
+          "title": "Fundamental rights at Frontex",
+          "publisher": "Frontex",
+          "url": "https://frontex.europa.eu/accountability/fundamental-rights/fundamental-rights-at-frontex",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Fundamental Rights Office",
+          "publisher": "Frontex",
+          "url": "https://frontex.europa.eu/fundamental-rights/fundamental-rights-at-frontex/fundamental-rights-office",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 37
+    },
+    {
+      "id": "c5-s4-l40",
+      "section": "Altă întrebare",
+      "speaker": "Raluca",
+      "excerpt": "{ro:Fapta nu constituie abuz în serviciu dacă paguba produsă se situează sub pragul de dou",
+      "chapter": 5,
+      "claim": "Parody of Emergency Ordinance 13/2017, which would have decriminalised abuse of office below a damage threshold of 200,000 lei.",
+      "sources": [
+        {
+          "title": "Se întoarce OUG 13? Iordache vrea ordonanţă de urgenţă pe abuzul în serviciu",
+          "publisher": "Adevărul",
+          "url": "https://adevarul.ro/politica/se-intoarce-oug-13-iordache-vrea-ordonanta-de-1790049.html",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 38
+    },
+    {
+      "id": "c5-s4-l41",
+      "section": "Altă întrebare",
+      "speaker": "Sorin",
+      "excerpt": "{ro:Doamna Florin Iordache, mai avem o întrebare!} {gl:Mrs Florin Iordache, we have one mo",
+      "chapter": 5,
+      "claim": "Florin Iordache, Romanian Minister of Justice from 4 January to 9 February 2017.",
+      "sources": [
+        {
+          "title": "Florin Iordache",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Florin_Iordache",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 39
+    },
+    {
+      "id": "c5-s6-l1",
+      "section": "The usual channels",
+      "speaker": "Gary",
+      "excerpt": "Afternoon, everyone. I'm Gary Holt, area manager for the Home Office's accommodation provi",
+      "chapter": 5,
+      "claim": "Marton Road runs from the centre of Middlesbrough to Marton crossroads at Ladgate Lane. The two hotels are fictional.",
+      "sources": [
+        {
+          "title": "A172 road (England)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/A172_road_(England)",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 40
+    },
+    {
+      "id": "c5-s6-l4",
+      "section": "The usual channels",
+      "speaker": "Priya",
+      "excerpt": "Thank you, I've got these. I'll put each one on your file today. Some of them are already ",
+      "chapter": 5,
+      "claim": "Teesside University is on Borough Road in the town centre; a site at 236 Marton Road is about 23 minutes' walk from Middlesbrough station.",
+      "sources": [
+        {
+          "title": "Open spaces of Middlesbrough from Teesside University",
+          "publisher": "Let's Ride",
+          "url": "https://letsride.co.uk/routes/open-spaces-of-middlesbrough-from-teesside-university",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Middlesbrough training venue (St John House, 236 Marton Road)",
+          "publisher": "St John Ambulance",
+          "url": "https://www.sja.org.uk/course-information/training-venues/middlesbrough/",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 41
+    },
+    {
+      "id": "c5-s6-l5",
+      "section": "The usual channels",
+      "speaker": "Gary",
+      "excerpt": "I've been asked to read you the department's statement, which went out a few minutes ago. ",
+      "chapter": 5,
+      "claim": "Cleveland Fire Brigade covers Middlesbrough. The Home Office statement is fiction.",
+      "sources": [],
+      "n": 42
+    },
+    {
+      "id": "c5-s6-l8",
+      "section": "The usual channels",
+      "speaker": "Andrew",
+      "excerpt": "What about robodebt-style mechanisms?",
+      "chapter": 5,
+      "claim": "Robodebt was an Australian automated debt-recovery scheme (2015 to 2020), found unlawful by the Federal Court in 2019; the Royal Commission reported on 7 July 2023 and called it \"crude and cruel\".",
+      "sources": [
+        {
+          "title": "Royal Commission into the Robodebt Scheme",
+          "publisher": "Royal Commission",
+          "url": "https://robodebt.royalcommission.gov.au/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Final report of the Royal Commission into the Robodebt Scheme",
+          "publisher": "Prime Minister of Australia",
+          "url": "https://www.pm.gov.au/media/final-report-royal-commission-robodebt-scheme",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 43
+    },
+    {
+      "id": "c5-s7-l3",
+      "section": "Into work",
+      "speaker": "Andrew",
+      "excerpt": "Scott Morrison, a former prime minister of Australia, known for robodebt, undermining welf",
+      "chapter": 5,
+      "claim": "Scott Morrison, prime minister of Australia 2018 to 2022, apologised in December 2019 for a family holiday in Hawaii during the bushfires.",
+      "sources": [
+        {
+          "title": "As wildfires rage, Australian PM apologizes for family vacation and defends climate policies",
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/world/wildfires-rage-australian-pm-apologizes-family-vacation-defends-climate-policies-n1106241",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Australian PM Scott Morrison accepts criticism of Hawaii holiday",
+          "publisher": "RNZ",
+          "url": "https://www.rnz.co.nz/news/world/406017/australian-pm-scott-morrison-accepts-criticism-of-hawaii-holiday",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Scott Morrison, 2019 election speech",
+          "publisher": "Museum of Australian Democracy",
+          "url": "https://moadoph.gov.au/explore/democracy/election-speeches/scott-morrison-2019",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 44
+    },
+    {
+      "id": "c5-s7-l5",
+      "section": "Into work",
+      "speaker": "Andrew",
+      "excerpt": "If you have a go, you will get a go.",
+      "chapter": 5,
+      "claim": "\"If you have a go, you get a go\" was a Morrison election theme in 2019.",
+      "sources": [
+        {
+          "title": "Question time in federal parliament",
+          "publisher": "SBS News",
+          "url": "https://www.sbs.com.au/news/article/question-time-in-federal-parliament/34jz9ytr0",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "PM Transcripts: \"a fair go for those who have a go\"",
+          "publisher": "Department of the Prime Minister and Cabinet",
+          "url": "https://pmtranscripts.pmc.gov.au/node/37974",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 45
+    },
+    {
+      "id": "c5-s7-l7",
+      "section": "Into work",
+      "speaker": "Andrew",
+      "excerpt": "\"Can you get off the grass please?\", says the homeowner. Scotty says \"let's move back from",
+      "chapter": 5,
+      "claim": "On 4 June 2020, in Googong (NSW), a homeowner interrupted Morrison's press conference with \"Can everyone get off the grass please?\" and \"Hey guys, I've just reseeded that\"; Morrison moved the press pack off the lawn.",
+      "sources": [
+        {
+          "title": "Hey Mister Prime Minister ... Scott! Can you get off my lawn please, mate?",
+          "publisher": "The Register",
+          "date": "04-06-2020",
+          "url": "https://www.theregister.com/2020/06/04/australia_pm_told_to_get_off_guys_lawn/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Man interrupts ScoMo's broadcast to tell him to get off his lawn",
+          "publisher": "Happy Mag",
+          "authors": "Claudia Schmidt",
+          "date": "04-06-2020",
+          "url": "https://happymag.tv/man-interrupts-scomos-broadcast-to-tell-him-get-off-my-lawn",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 46
+    },
+    {
+      "id": "c5-s7-l15",
+      "section": "Into work",
+      "speaker": "Andrew",
+      "excerpt": "Don't worry about that. We've got JobSeeker, which is not enough to live off.",
+      "chapter": 5,
+      "claim": "JobSeeker Payment is the Australian unemployment payment, paid through Centrelink (Services Australia).",
+      "sources": [
+        {
+          "title": "JobSeeker Payment",
+          "publisher": "myGov",
+          "url": "https://my.gov.au/en/services/work/recently-unemployed/payments-to-help-if-you-ve-lost-your-job/payments-to-help-job-seekers/jobseeker-payment",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 47
+    },
+    {
+      "id": "c5-s7-l23",
+      "section": "Into work",
+      "speaker": "Andrew",
+      "excerpt": "The service that deals with payments, pensions. It also offers temporary labor to be paid ",
+      "chapter": 5,
+      "claim": "Centrelink is the Services Australia programme for payments; Jobseeker recipients agree to a Job Plan with mutual obligation requirements.",
+      "sources": [
+        {
+          "title": "New to JobSeeker Payment",
+          "publisher": "Services Australia",
+          "url": "https://www.servicesaustralia.gov.au/new-to-jobseeker-payment",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 48
+    },
+    {
+      "id": "c5-s7-l24",
+      "section": "Into work",
+      "speaker": "Erin",
+      "excerpt": "So it's the Jobcentre with more sunshine. Over here you get a work coach, and if the bus d",
+      "chapter": 5,
+      "claim": "Universal Credit claimants work with a work coach and can be sanctioned for missing appointments; DWP statistics to April 2020 put the median Universal Credit sanction at 29 days.",
+      "sources": [
+        {
+          "title": "Universal Credit sanctions",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/guidance/universal-credit-sanctions",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Avoid a Universal Credit sanction",
+          "publisher": "Advicenow",
+          "url": "https://www.advicenow.org.uk/get-help/benefits/universal-credit-uc/avoid-universal-credit-sanction",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Benefit sanctions statistics to April 2020",
+          "publisher": "Department for Work and Pensions, GOV.UK",
+          "url": "https://gov.uk/government/statistics/benefit-sanctions-statistics-to-april-2020-experimental/benefit-sanctions-statistics-to-april-2020",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 49
+    },
+    {
+      "id": "c5-s8-l16",
+      "section": "The censors",
+      "speaker": "Erin",
+      "excerpt": "Mine lived through the steelworks at Redcar shutting down. I was six. Dad still slows the ",
+      "chapter": 5,
+      "claim": "The SSI Redcar steelworks, with the second largest blast furnace in Europe, closed in October 2015 with about 2,200 jobs lost.",
+      "sources": [
+        {
+          "title": "SSI Redcar, Closure in United Kingdom",
+          "publisher": "Eurofound",
+          "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/85165",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Teesside Steelworks",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teesside_Steelworks",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 50
+    },
+    {
+      "id": "c5-s9-l3",
+      "section": "Tapestry",
+      "speaker": "Andrew",
+      "excerpt": "Grey buildings, massive parking lots, wide roads, infernal traffic, degrading infrastructu",
+      "chapter": 5,
+      "claim": "Palm trees planted at Piața Unirii in Bucharest by the Sector 3 mayor were removed by the City Hall.",
+      "sources": [
+        {
+          "title": "Nicușor Dan scoate palmierii puși de Negoiță la Unirii",
+          "publisher": "HotNews",
+          "url": "https://hotnews.ro/nicusor-dan-scoate-palmierii-pusi-de-negoita-la-unirii-centrul-capitalei-nu-e-gradina-cu-maimute-a-primarului-negoita-65520",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 51
+    },
+    {
+      "id": "c5-s9-l19",
+      "section": "Tapestry",
+      "speaker": "Andrew",
+      "excerpt": "Introducing the tenth edition of the PNDL program, the program designed to develop village",
+      "chapter": 5,
+      "claim": "The National Local Development Programme (PNDL), started in 2013, funds local works from the national budget and has been criticised for political clientelism; it continued as \"Anghel Saligny\".",
+      "sources": [
+        {
+          "title": "Despre PNDL, programul care a inflamat Coaliția",
+          "publisher": "Cotidianul",
+          "url": "https://www.cotidianul.ro/despre-pndl-programul-care-a-inflamat-coalitia/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Afară e Saligny, înăuntru e PNDL",
+          "publisher": "Europa Liberă România",
+          "url": "https://romania.europalibera.org/a/clientelismul-pndl-congres-pnl/31407088.html",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Clientelismul politic 2012-2016 (report coverage)",
+          "publisher": "Economica.net",
+          "url": "https://www.economica.net/guvernul-si-a-sustinut-discretionar-proprii-primari-cu-peste-7-5-mld-lei-din-fondul-de-rezerva-in-perioada-2012-2016_116831.html/amp",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 52
+    },
+    {
+      "id": "c5-s9-l21",
+      "section": "Tapestry",
+      "speaker": "Andrew",
+      "excerpt": "The mayor taps into the public funds. \"I have done nothing\", the mayor says. \"I have not b",
+      "chapter": 5,
+      "claim": "Recorder's investigation \"Asphalt\" (Alex Nedea and David Muntean, 22 May 2019) followed road works paid through the National Local Development Programme (PNDL), including asphalt laid directly on the ground and firms close to the ruling party.",
+      "sources": [
+        {
+          "title": "Investigation by Recorder: Asphalt",
+          "publisher": "Recorder (YouTube, @RecorderRomania)",
+          "date": "22-05-2019",
+          "authors": "Alex Nedea, David Muntean",
+          "url": "https://www.youtube.com/watch?v=G1CDMekM1fc",
+          "metadata": "yt-dlp",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 53
+    },
+    {
+      "id": "c5-s10-l10",
+      "section": "Seventy-two hours",
+      "speaker": "Erin",
+      "excerpt": "So you went up and down the Strait with every turn of the tide, six hours one way and six ",
+      "chapter": 5,
+      "claim": "In the Dover Strait the tidal stream reverses roughly every six hours, north-east on the flood and south-west on the ebb.",
+      "sources": [
+        {
+          "title": "The Dover Straits: tides and navigation",
+          "publisher": "Big Rick Channel Swim Team",
+          "url": "https://bigrickchannelswimteam.blogspot.com/p/tides-and-navigation.html",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Currents",
+          "publisher": "Kayarchy, the sea kayaker's online handbook",
+          "url": "https://www.kayarchy.co.uk/html/03thesea/006currents.htm",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 54
+    },
+    {
+      "id": "c5-s10-l16",
+      "section": "Seventy-two hours",
+      "speaker": "Erin",
+      "excerpt": "The idea is that no one town should have to take everyone, so the Home Office spreads peop",
+      "chapter": 5,
+      "claim": "Asylum dispersal works to a ratio of no more than one asylum seeker per 200 residents; Middlesbrough has repeatedly been above it.",
+      "sources": [
+        {
+          "title": "Asylum accommodation in the UK",
+          "publisher": "Migration Observatory, University of Oxford",
+          "url": "https://migrationobservatory.ox.ac.uk/resources/briefings/asylum-accommodation-in-the-uk/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Middlesbrough continues to home highest proportion of asylum seekers",
+          "publisher": "Teesside Gazette",
+          "url": "https://www.gazettelive.co.uk/news/teesside-news/middlesbrough-continues-home-highest-proportion-11391415",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Asylum Seeker Dispersal Policy, Westminster Hall debate, 3 May 2016",
+          "publisher": "Hansard, UK Parliament",
+          "url": "https://hansard.parliament.uk/Commons/2016-05-03/debates/1605032000003/AsylumSeekerDispersalPolicy",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 55
+    },
+    {
+      "id": "c5-s11-l1",
+      "section": "Whited out",
+      "speaker": "Andrew",
+      "excerpt": "Now I remember that GECOR Giurgiu, the firm responsible for some of the poor quality rural",
+      "chapter": 5,
+      "claim": "George Cusă is the director of GECOR Giurgiu, an infrastructure firm.",
+      "sources": [
+        {
+          "title": "George Cusă, director GECOR Giurgiu: mesaj de Crăciun",
+          "publisher": "Giurgiuveanul",
+          "url": "https://giurgiuveanul.ro/george-cusa-director-gecor-giurgiu-mesaj-de-craciun/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Investigation by Recorder: Asphalt",
+          "publisher": "Recorder (YouTube, @RecorderRomania)",
+          "date": "22-05-2019",
+          "authors": "Alex Nedea, David Muntean",
+          "url": "https://www.youtube.com/watch?v=G1CDMekM1fc",
+          "metadata": "yt-dlp",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 56
+    },
+    {
+      "id": "c5-s11-l5",
+      "section": "Whited out",
+      "speaker": "Andrew",
+      "excerpt": "One of them dealt with textiles and was totally irrelevant.",
+      "chapter": 5,
+      "claim": "GECOR SRL (founded 4 February 2009, Livada de Bihor, Bihor County) is a textile wholesaler, unrelated to GECOR Giurgiu.",
+      "sources": [
+        {
+          "title": "GECOR SRL",
+          "publisher": "ListaFirme",
+          "url": "https://listafirme.eu/gecor-srl-25063551/",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 57
+    },
+    {
+      "id": "c5-s11-l9",
+      "section": "Whited out",
+      "speaker": "Andrew",
+      "excerpt": "There used to be a mayor who cut water supply because he was losing power.",
+      "chapter": 5,
+      "claim": "The mayor, the water cut, the Apele Române fine and the document scanned with most of its left side cut off and its dates whited out come from Recorder's \"Minuni electorale\" (9 September 2020), on what mayors do before local elections, including people left without water for not voting the right way.",
+      "sources": [
+        {
+          "title": "Minuni electorale",
+          "publisher": "Recorder (YouTube, @RecorderRomania)",
+          "date": "09-09-2020",
+          "url": "https://www.youtube.com/watch?v=oQtBQwOC-Jc",
+          "metadata": "yt-dlp",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 58
+    },
+    {
+      "id": "c5-s11-l17",
+      "section": "Whited out",
+      "speaker": "Andrew",
+      "excerpt": "When the town hall sent the document to Recorder, a large part of its left side was missin",
+      "chapter": 5,
+      "claim": "Inspired from Recorder's \"Minuni electorale\" (9 September 2020).",
+      "sources": [
+        {
+          "title": "Minuni electorale",
+          "publisher": "Recorder (YouTube, @RecorderRomania)",
+          "date": "09-09-2020",
+          "url": "https://www.youtube.com/watch?v=oQtBQwOC-Jc",
+          "metadata": "yt-dlp",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 59
+    },
+    {
+      "id": "c6-s1",
+      "section": "Marton Road",
+      "speaker": null,
+      "excerpt": "At 13:15 on Tuesday, 25 December, Marton Road is empty in both directions, the shops shutt",
+      "chapter": 6,
+      "claim": "Bus operators in the North East of England run no services on Christmas Day.",
+      "sources": [
+        {
+          "title": "Christmas and New Year buses",
+          "publisher": "Go North East",
+          "url": "https://newsroom.gonortheast.co.uk/news/christmas-and-new-year-buses-438735",
+          "accessed": "23-12-2026",
+          "date": "02-12-2021"
+        },
+        {
+          "title": "Christmas and New Year buses",
+          "publisher": "Go North East",
+          "url": "https://newsroom.gonortheast.co.uk/news/christmas-and-new-year-buses-416487",
+          "accessed": "23-12-2026",
+          "date": "02-12-2020"
+        }
+      ],
+      "n": 60
+    },
+    {
+      "id": "c6-s1-l37",
+      "section": "Marton Road",
+      "speaker": "Mark",
+      "excerpt": "Only for the day, and the cash machines keep working. Greece was a different thing. I reme",
+      "chapter": 6,
+      "claim": "Greek banks stayed closed for three weeks and reopened on 20 July 2015; cash withdrawals were limited to 60 euros a day during the closure and after the reopening.",
+      "sources": [
+        {
+          "title": "At last, banks reopen in Greece after 3 long weeks",
+          "publisher": "NPR",
+          "url": "https://www.npr.org/transcripts/424571412",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Greek banks reopen but frustrations and restrictions remain",
+          "publisher": "Euronews",
+          "url": "https://www.euronews.com/2015/07/20/greek-banks-reopen-but-frustrations-and-restrictions-remain",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 61
+    },
+    {
+      "id": "c6-s1-l43",
+      "section": "Marton Road",
+      "speaker": "Mark",
+      "excerpt": "It comes from towns like this one. The steelworks at Redcar shut in 2015, three thousand j",
+      "chapter": 6,
+      "claim": "The SSI Redcar steelworks closed in October 2015 with about 2,200 direct jobs lost.",
+      "sources": [
+        {
+          "title": "SSI Redcar, Closure in United Kingdom",
+          "publisher": "Eurofound",
+          "url": "https://apps.eurofound.europa.eu/restructuring-events/detail/85165",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Teesside Steelworks",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teesside_Steelworks",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 62
+    },
+    {
+      "id": "c6-s1-l47",
+      "section": "Marton Road",
+      "speaker": "Mark",
+      "excerpt": "Partly. Karen and I both voted Leave in 2016, and so did Ken. Nearly two thirds of Middles",
+      "chapter": 6,
+      "claim": "In the 2016 EU referendum, Middlesbrough voted 65.5% to leave and 34.5% to remain, on a turnout of 64.9%.",
+      "sources": [
+        {
+          "title": "EU referendum: how your area voted",
+          "publisher": "Gazette Live",
+          "url": "https://www.gazettelive.co.uk/news/teesside-news/eu-referendum-how-your-area-11519268",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 63
+    },
+    {
+      "id": "c6-s2-l2",
+      "section": "The blue door",
+      "speaker": "Andrew",
+      "excerpt": "In Persepolis, the Christmas visit symbolizes the choice to change culture.",
+      "chapter": 6,
+      "claim": "In Persepolis 2, Marjane Satrapi, a teenager in Vienna, spends Christmas in the Tyrol with the family of her roommate Lucia and goes with them to midnight Mass.",
+      "sources": [
+        {
+          "title": "Persepolis (comics)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Persepolis_(comics)",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Persepolis 2: The Story of a Return, The Soup and Tyrol",
+          "publisher": "SparkNotes",
+          "url": "https://www.sparknotes.com/lit/persepolis-2-the-story-of-a-return/section1/",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 64
+    },
+    {
+      "id": "c6-s2-l11",
+      "section": "The blue door",
+      "speaker": "Ken",
+      "excerpt": "Romania. It's where they shot Ceaușescu and his wife, on Christmas Day. I remember it on t",
+      "chapter": 6,
+      "claim": "Nicolae and Elena Ceaușescu were tried by a military court at the barracks in Târgoviște and shot on 25 December 1989; footage of the trial and of their bodies was shown on television.",
+      "sources": [
+        {
+          "title": "Trial and execution of Nicolae and Elena Ceaușescu",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Trial_and_execution_of_Nicolae_and_Elena_Ceau%C8%99escu",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "30 years since Romania's Ceausescu was executed",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/world/2019/1225/1102976-romania-ceausescu-1989",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 65
+    },
+    {
+      "id": "c6-s2-l23",
+      "section": "The blue door",
+      "speaker": "Jade",
+      "excerpt": "That one was my dissertation, near enough. Every year most people say crime is going up ac",
+      "chapter": 6,
+      "claim": "Crime measured by the Crime Survey for England and Wales has fallen since a peak in 1995, while most adults in the survey say crime in the country as a whole has been rising.",
+      "sources": [
+        {
+          "title": "Public perceptions of crime in England and Wales",
+          "publisher": "Office for National Statistics",
+          "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/crimeandjustice/articles/publicperceptionsofcrimeinenglandandwales/latest",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 66
+    },
+    {
+      "id": "c6-s3-l14",
+      "section": "Dark meat",
+      "speaker": "Jade",
+      "excerpt": "Be careful in January, then. Once you start a full-time master's, the DWP will stop your U",
+      "chapter": 6,
+      "claim": "Most full-time students, including students on postgraduate courses, cannot claim Universal Credit; the exceptions include students who are responsible for a child.",
+      "sources": [
+        {
+          "title": "Universal Credit and students",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/guidance/universal-credit-and-students",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 67
+    },
+    {
+      "id": "c6-s3-l17",
+      "section": "Dark meat",
+      "speaker": "Andrew",
+      "excerpt": "The Australian program that pays you below the poverty line if you are unemployed, current",
+      "chapter": 6,
+      "claim": "Research by ACOSS and UNSW Sydney, published in October 2026, found 76% of people in households relying mainly on JobSeeker Payment below the poverty line; the single rate of JobSeeker was 40% of the minimum wage in July 2026.",
+      "sources": [
+        {
+          "title": "Three in four people in households reliant on JobSeeker live in poverty",
+          "publisher": "UNSW Sydney",
+          "url": "https://www.unsw.edu.au/newsroom/news/2026/10/three-in-four-people-in-households-reliant-on-jobseeker-live-in-poverty",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Why JobSeeker, Youth Allowance, Parenting Payment and related payments need to increase: key facts",
+          "publisher": "ACOSS",
+          "url": "https://assets.nationbuilder.com/acoss/pages/207/attachments/original/1783399309/Raise_the_Rate_July2026.pdf",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 68
+    },
+    {
+      "id": "c6-s3-l22",
+      "section": "Dark meat",
+      "speaker": "Erin",
+      "excerpt": "About thirty-five thousand a year, with the extra for nights and weekends, and most of it ",
+      "chapter": 6,
+      "claim": "In 2026 HM Coastguard advertised Maritime Operations Officer posts at £26,607 a year, with up to £7,500 in allowances after training for night working, rotating shifts, public holidays and weekends; operations officers work 12-hour day and night shifts.",
+      "sources": [
+        {
+          "title": "Maritime Operations Officer",
+          "publisher": "Maritime and Coastguard Agency (myjobscotland)",
+          "url": "https://myjobscotland.gov.uk/organisations/maritime-and-coastguard-agency/jobs/maritime-operations-officer-464880",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Maritime Operations Officer",
+          "publisher": "Find a job, DWP",
+          "url": "https://findajob.dwp.gov.uk/details/17983590",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Senior Maritime Operations Officer",
+          "publisher": "Find a job, DWP",
+          "url": "https://findajob.dwp.gov.uk/details/16658804",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 69
+    },
+    {
+      "id": "c6-s3-l33",
+      "section": "Dark meat",
+      "speaker": "Andrew",
+      "excerpt": "It was in the first half of communist rule, but in the second half it opposed the invasion",
+      "chapter": 6,
+      "claim": "Romania refused to take part in the Warsaw Pact invasion of Czechoslovakia, and on 21 August 1968 Nicolae Ceaușescu condemned it before about 100,000 people in Bucharest.",
+      "sources": [
+        {
+          "title": "Ceaușescu's speech of 21 August 1968",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ceau%C8%99escu%27s_speech_of_21_August_1968",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 70
+    },
+    {
+      "id": "c6-s3-l36",
+      "section": "Dark meat",
+      "speaker": "Ken",
+      "excerpt": "Here we got the poor planning without the shooting. When the shipyards on the Tees closed,",
+      "chapter": 6,
+      "claim": "Smith's Dock at South Bank, the last shipyard on the Tees, closed in February 1987, after building more than 900 vessels since 1910.",
+      "sources": [
+        {
+          "title": "Smith's Dock Company",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Smiths_Dock_Company",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Smiths Dock Co",
+          "publisher": "Grace's Guide to British Industrial History",
+          "url": "https://gracesguide.co.uk/Smiths_Dock_Co",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 71
+    },
+    {
+      "id": "c6-s3-l39",
+      "section": "Dark meat",
+      "speaker": "Andrew",
+      "excerpt": "Romania switched alliance from the Axis to the Allies in 1944.",
+      "chapter": 6,
+      "claim": "On 23 August 1944 King Michael I led a coup against Ion Antonescu, and Romania changed sides from the Axis to the Allies; it declared war on Germany on 25 August.",
+      "sources": [
+        {
+          "title": "1944 Romanian coup d'état",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944_Romanian_coup_d%27%C3%A9tat",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "1944 in Romania",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1944_in_Romania",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 72
+    },
+    {
+      "id": "c6-s3-l41",
+      "section": "Dark meat",
+      "speaker": "Andrew",
+      "excerpt": "Moș Ilie is said to have been an independence fighter in 1821, who fought against Turkish ",
+      "chapter": 6,
+      "claim": "The Wallachian uprising of 1821, led by Tudor Vladimirescu, rose against the Phanariote regime of princes from the Phanar district of Constantinople; the Ottomans won militarily, and the uprising brought the Phanariote era to an end.",
+      "sources": [
+        {
+          "title": "Wallachian uprising of 1821",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wallachian_uprising_of_1821",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "The Phanariote Rule of the Romanian Principalities",
+          "publisher": "Radio Romania International",
+          "url": "https://rri.ro/en/features-and-reports/the-history-show/the-phanariote-rule-of-the-romanian-principalities-id130377.html",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 73
+    },
+    {
+      "id": "c6-s3-l45",
+      "section": "Dark meat",
+      "speaker": "Andrew",
+      "excerpt": "They were local barons, who themselves hired {ro:arendași} to manage the land they owned.",
+      "chapter": 6,
+      "claim": "Before 1907 most Romanian peasants leased land from an intermediary lessor (arendaș), who rented the large estates from the landowners.",
+      "sources": [
+        {
+          "title": "1907 Romanian peasants' revolt",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1907_Romanian_peasants%27_revolt",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 74
+    },
+    {
+      "id": "c6-s4-l8",
+      "section": "Boyars",
+      "speaker": "Andrew",
+      "excerpt": "Peasants revolted against the abusive boyars, who were imposing high taxes and paying the ",
+      "chapter": 6,
+      "claim": "The 1907 peasants' revolt lasted from 21 February to 5 April 1907 and was crushed by the army; the official count was 419 dead, other estimates range from 1,786 to 11,000, and about 10,000 people were arrested.",
+      "sources": [
+        {
+          "title": "1907 Romanian peasants' revolt",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1907_Romanian_peasants%27_revolt",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 75
+    },
+    {
+      "id": "c6-s4-l17",
+      "section": "Boyars",
+      "speaker": "Ken",
+      "excerpt": "Those two were Thatcher's favourites, weren't they?",
+      "chapter": 6,
+      "claim": "Friedrich Hayek and Milton Friedman are among the thinkers most closely associated with Thatcherism; a 1980 essay in the Margaret Thatcher Foundation archive calls them the new sages of the new Conservatives.",
+      "sources": [
+        {
+          "title": "The New Conservatism (1980)",
+          "publisher": "Margaret Thatcher Foundation",
+          "url": "https://margaretthatcher.org/document/109505",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Thatcherism",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thatcherism",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 76
+    },
+    {
+      "id": "c6-s4-l28",
+      "section": "Boyars",
+      "speaker": "Mark",
+      "excerpt": "The King gives a short speech on the television every Christmas Day at three o'clock. Ken ",
+      "chapter": 6,
+      "claim": "The royal Christmas broadcast began on radio in 1932, was first televised in 1957, and is shown on British television at 3pm on Christmas Day.",
+      "sources": [
+        {
+          "title": "The Christmas Broadcast",
+          "publisher": "The Royal Family",
+          "url": "https://www.royal.uk/the-christmas-broadcast",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Christmas Broadcast 1957",
+          "publisher": "The Royal Family",
+          "url": "https://www.royal.uk/christmas-broadcast-1957",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Launch of a Royal YouTube Channel",
+          "publisher": "The Royal Family",
+          "url": "https://www.royal.uk/launch-royal-youtube-channel?page=16",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 77
+    },
+    {
+      "id": "c6-s4-l31",
+      "section": "Boyars",
+      "speaker": "Andrew",
+      "excerpt": "Pahonțu was the leader of the SPP, the President's guard. It is a secret service, and the ",
+      "chapter": 6,
+      "claim": "In August 2026 Recorder reported that Lucian Pahonțu, director of the Protection and Guard Service (SPP) since 2005, served as an officer in the Securitate Troops from 1987 to 1990 and was with the forces deployed against protesters in Bucharest on the night of 21 December 1989; Pahonțu rejected the findings. President Nicușor Dan said that Pahonțu was not in that situation and that the SPP is not a secret service, although the law allows the SPP to gather information openly or covertly.",
+      "sources": [
+        {
+          "title": "Journalistic investigation raises questions about Romanian security chief Lucian Pahonțu's pre-1989 past",
+          "publisher": "Romania Insider",
+          "url": "https://www.romania-insider.com/journalistic-investigation-security-chief-lucian-pahontus-2026",
+          "date": "28-08-2026",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Romanian security chief Lucian Pahonțu rejects accusations of involvement in communist-era suppression",
+          "publisher": "Romania Insider",
+          "url": "https://www.romania-insider.com/spp-chief-lucian-pahontu-rejects-accusations-2026",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Nicușor Dan, despre acuzațiile la adresa șefului SPP: Domnul Pahonțu nu e în această situație",
+          "publisher": "Agerpres",
+          "url": "https://agerpres.ro/2026/08/27/nicusor-dan-despre-acuzatiile-la-adresa-sefului-spp-domnul-pahontu-nu-e-in-aceasta-situatie--1588528",
+          "date": "27-08-2026",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Reflexul Securității la Cotroceni",
+          "publisher": "Spotmedia",
+          "url": "https://spotmedia.ro/stiri/opinii-si-analize/reflexul-securitatii-la-cotroceni",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Recorder: Avem dovezi că Lucian Pahonțu și Nicușor Dan mint",
+          "publisher": "HotNews",
+          "url": "https://hotnews.ro/noi-documente-din-dosarul-revolutiei-despre-prezenta-lui-pahontu-in-zona-in-care-au-fost-loviti-si-omoriti-oameni-publicate-de-recorder-avem-dovezi-ca-lucian-pahontu-cat-si-nicusor-dan-mint-2436199",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 78
+    },
+    {
+      "id": "c6-s7-l26",
+      "section": "Persons on board",
+      "speaker": "Erin",
+      "excerpt": "It's still here. \"Wednesday, 12 March 2025. Swam across Hemlington Lake after school. So c",
+      "chapter": 6,
+      "claim": "Hemlington Lake has a simple metal footbridge over Bluebell Beck, where the beck feeds into the lake; it was built during a three-year programme of improvements to the lake and its fishing facilities.",
+      "sources": [
+        {
+          "title": "Approaching the Bridge",
+          "publisher": "Stillwalks",
+          "url": "https://stillwalks.com/approaching-the-bridge/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Hemlington Lake & Recreation Centre",
+          "publisher": "FishAdviser",
+          "url": "https://www.fishadviser.co.uk/fishery/3050/Hemlington-Lake-&-Recreation-Centre",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 79
+    },
+    {
+      "id": "c10-s1",
+      "section": "Two kilometres from a field",
+      "speaker": null,
+      "excerpt": "He spends the next hours at the desk, going from one page to the next. The Public Law Proj",
+      "chapter": 10,
+      "claim": "In judicial review, the court examines how a public body's decision was made; its role is supervisory. The Administrative Court refuses permission to some claims, usually because they are unlikely to succeed.",
+      "sources": [
+        {
+          "title": "An Introduction to Judicial Review (Short Guide 3)",
+          "publisher": "Public Law Project",
+          "url": "https://publiclawproject.org.uk/content/uploads/data/resources/6/PLP_Short_Guide_3_1305.pdf",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "An introduction to public law",
+          "publisher": "Public Law Project",
+          "url": "https://publiclawproject.org.uk/guide-to-pl-test/",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 80
+    },
+    {
+      "id": "c10-s1",
+      "section": "Two kilometres from a field",
+      "speaker": null,
+      "excerpt": "He spends the next hours at the desk, going from one page to the next. The Public Law Proj",
+      "chapter": 10,
+      "claim": "Under rule 54.5 of the Civil Procedure Rules, a judicial review claim form must be filed promptly, and in any event not later than three months after the grounds to make the claim first arose; the parties cannot extend this by agreement.",
+      "sources": [
+        {
+          "title": "Civil Procedure Rules, Part 54: Judicial review and statutory review",
+          "publisher": "Ministry of Justice",
+          "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part54",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 81
+    },
+    {
+      "id": "c10-s1",
+      "section": "Two kilometres from a field",
+      "speaker": null,
+      "excerpt": "The Immigration Advice Authority's guidance says that Level Three organizations can write ",
+      "chapter": 10,
+      "claim": "Immigration advice organisations regulated at Level Three in immigration and asylum can represent clients at appeal and write a pre-action protocol letter for judicial review; some can manage the judicial review process, but must instruct a barrister for the litigation and advocacy.",
+      "sources": [
+        {
+          "title": "Finding and using an OISC-regulated organisation",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/government/publications/finding-and-using-an-oisc-regulated-organisation/finding-and-using-an-oisc-regulated-organisation",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 82
+    },
+    {
+      "id": "c10-s2-l5",
+      "section": "Three doors",
+      "speaker": "Ilona",
+      "excerpt": "Why would they? Because the department has worked this way for more than twenty years, and",
+      "chapter": 10,
+      "claim": "In an interview with the Daily Telegraph on 25 May 2012, Home Secretary Theresa May said the aim was to create a really hostile environment for illegal migration. The policy followed the Conservative pledge to cut net migration from the hundreds of thousands to the tens of thousands, a target that was never met. In 2013 the Home Office's Operation Vaken sent vans around six London boroughs telling people in the UK illegally to go home or face arrest; they were withdrawn after a public outcry.",
+      "sources": [
+        {
+          "title": "Home Office hostile environment policy",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Home_Office_hostile_environment_policy",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Hostile environment: the UK government's draconian immigration policy explained",
+          "publisher": "The Conversation",
+          "url": "https://theconversation.com/hostile-environment-the-uk-governments-draconian-immigration-policy-explained-95460",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Did Labour invent the 'hostile environment'?",
+          "publisher": "Full Fact",
+          "url": "https://fullfact.org/immigration/michael-gove-hostile-environment-labour/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Hostile environment, Brexit and missed targets: 14 years of Tory immigration policy",
+          "publisher": "Electronic Immigration Network",
+          "url": "https://www.ein.org.uk/blog/hostile-environment-brexit-and-missed-targets-14-years-tory-immigration-policy",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 83
+    },
+    {
+      "id": "c10-s2-l5",
+      "section": "Three doors",
+      "speaker": "Ilona",
+      "excerpt": "Why would they? Because the department has worked this way for more than twenty years, and",
+      "chapter": 10,
+      "claim": "Amber Rudd resigned as Home Secretary on 29 April 2018, during the Windrush scandal, after leaked documents showed that her department had targets for removals, which she had denied to the Home Affairs Committee. Members of the Windrush generation who had the right to live in the UK had been wrongly threatened with deportation.",
+      "sources": [
+        {
+          "title": "Britain's Home Secretary Steps Down Amid Row Over Deportation Targets",
+          "publisher": "NPR",
+          "url": "https://www.npr.org/sections/thetwo-way/2018/04/30/606979884/britains-home-secretary-steps-down-amid-row-over-deportation-targets",
+          "date": "30-04-2018",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "British interior minister Rudd resigns after immigration scandal",
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2018/04/30/british-interior-minister-rudd-resigns-after-immigration-scandal.html",
+          "date": "30-04-2018",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "UK: Amber Rudd resigns in wake of Windrush scandal",
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2018/4/30/uk-amber-rudd-resigns-in-wake-of-windrush-scandal",
+          "date": "30-04-2018",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 84
+    },
+    {
+      "id": "c10-s2-l8",
+      "section": "Three doors",
+      "speaker": "Beatriz",
+      "excerpt": "There are three doors, and none of them is wide. The first one: a court here can't cancel ",
+      "chapter": 10,
+      "claim": "Under section 4 of the Human Rights Act 1998, a higher court that finds a provision of an Act incompatible with a Convention right may make a declaration of incompatibility. The declaration does not affect the validity, continuing operation or enforcement of the provision; the law stays as it is until Parliament changes it.",
+      "sources": [
+        {
+          "title": "Human Rights Act 1998, section 4",
+          "publisher": "legislation.gov.uk",
+          "url": "https://www.legislation.gov.uk/ukpga/1998/42/section/4",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Declaration of incompatibility",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Declaration_of_incompatibility",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "Human Rights Act 1998",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Human_Rights_Act_1998",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 85
+    },
+    {
+      "id": "c10-s2-l8",
+      "section": "Three doors",
+      "speaker": "Beatriz",
+      "excerpt": "There are three doors, and none of them is wide. The first one: a court here can't cancel ",
+      "chapter": 10,
+      "claim": "In Independent Monitoring Authority v Secretary of State for the Home Department [2022] EWHC 3274 (Admin), the High Court ruled in December 2022 that parts of the EU Settlement Scheme were unlawful: citizens with pre-settled status could not lose their rights under the Withdrawal Agreement for failing to make a second application. The judge found the government's interpretation of the agreement wrong in law. The IMA, set up under the agreement to protect citizens' rights, brought the case.",
+      "sources": [
+        {
+          "title": "Independent Monitoring Authority successful in landmark High Court challenge against Home Office",
+          "publisher": "IMA",
+          "url": "https://ima-citizensrights.org.uk/news_events/independent-monitoring-authority-successful-in-landmark-high-court-challenge-against-home-office/",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "UK's post-Brexit settlement scheme for EU citizens unlawful, says court",
+          "publisher": "RTÉ",
+          "url": "https://www.rte.ie/news/brexit/2022/1221/1343131-uk-brexit",
+          "date": "21-12-2022",
+          "accessed": "23-12-2026"
+        },
+        {
+          "title": "High Court finds EU Settlement Scheme breaches the Withdrawal Agreement",
+          "publisher": "Free Movement",
+          "url": "https://freemovement.org.uk/high-court-finds-eu-settlement-scheme-breaches-the-withdrawal-agreement/",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 86
+    },
+    {
+      "id": "c10-s3-l20",
+      "section": "Objective criteria",
+      "speaker": "Andrew",
+      "excerpt": "...turned a blind eye to the theory of the four essential road layers, instead...",
+      "chapter": 10,
+      "claim": "Recorder's investigation shows the four layers of a correctly built road, with their cost per kilometre: 20 cm of ballast (8,600 euros), 15 cm of crushed stone (12,000 euros), 6 cm of base asphalt (30,000 euros) and 4 cm of wearing asphalt (21,000 euros).",
+      "sources": [
+        {
+          "title": "INVESTIGAȚIE RECORDER. Drumurile și hoția: cum se fură la asfaltările din PNDL",
+          "publisher": "Recorder, on YouTube",
+          "url": "https://www.youtube.com/watch?v=G1CDMekM1fc",
+          "authors": "Alex Nedea, David Muntean",
+          "date": "22-05-2019",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 87
+    },
+    {
+      "id": "c10-s3-l24",
+      "section": "Objective criteria",
+      "speaker": "Andrew",
+      "excerpt": "It is a real place. The Schitu road is one of the roads that was constructed by MARSILVA S",
+      "chapter": 10,
+      "claim": "In its investigation of the National Local Development Programme (PNDL), Recorder found roads where asphalt had been poured directly on the earth so that the money for materials stayed with the builders. Among the firms from Giurgiu County it examined are MARSILVA SRL, which built the PNDL road at Schitu, and CONDOR PĂDURARU SRL. The investigation compares the Schitu works with an EU-funded road at Bărbătești: asphalt at 200 against 103 lei per tonne, a tubular culvert at 10,500 against 3,800 lei, and ditches at 85,200 against 33,200 lei per kilometre.",
+      "sources": [
+        {
+          "title": "INVESTIGAȚIE RECORDER. Drumurile și hoția: cum se fură la asfaltările din PNDL",
+          "publisher": "Recorder, on YouTube",
+          "url": "https://www.youtube.com/watch?v=G1CDMekM1fc",
+          "authors": "Alex Nedea, David Muntean",
+          "date": "22-05-2019",
+          "accessed": "23-12-2026"
+        }
+      ],
+      "n": 88
+    },
+    {
+      "id": "c13-s1",
+      "section": "Themis West 2.14",
+      "speaker": null,
+      "excerpt": "In the town center, he gets off with half the bus and walks on Borough Road with the crowd",
+      "chapter": 13,
+      "claim": "Teesside University's main entrance is at the old Constantine College building, fronted by the clock tower of the Waterhouse building, the former Middlesbrough High School of 1877. The Themis building houses the Teesside University Law Clinic. Room 2.14 and Dr Keane are fiction.",
+      "sources": [
+        {
+          "title": "Teesside University",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Teesside_University",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Teesside University Law Clinic",
+          "publisher": "LawWorks",
+          "url": "https://www.lawworks.org.uk/find-legal-advice/individuals/teesside-university-law-clinic",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 89
+    },
+    {
+      "id": "c13-s1-l12",
+      "section": "Themis West 2.14",
+      "speaker": "Andrew",
+      "excerpt": "{ro:De mântuială} comes from {ro:a mântui}, the religious sense of saving.",
+      "chapter": 13,
+      "claim": "The Romanian verb \"a mântui\" means to save or redeem, in the Christian sense of salvation, and, in popular use, also to finish; Romanian dictionaries derive it from Hungarian.",
+      "sources": [
+        {
+          "title": "mântui",
+          "publisher": "University of Sheffield, Romanian frequency dictionary",
+          "url": "https://fpet.shef.ac.uk/rom/m%C3%A2ntuit",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Some etymological considerations on the Romanian mântui, to redeem",
+          "publisher": "Journal of Romanian Linguistics and Culture (limbaromana.org)",
+          "url": "https://limbaromana.org/en/some-etymological-considerations-on-the-romanian-mantui-to-redeem/",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 90
+    },
+    {
+      "id": "c13-s1-l21",
+      "section": "Themis West 2.14",
+      "speaker": "Tomasz",
+      "excerpt": "Mine's Polish, {pl:na odwal się}. It means a job done just to get it off your hands. The f",
+      "chapter": 13,
+      "claim": "\"Na odwal się\" is colloquial Polish for work done shoddily, with the least effort; \"odwal się\" on its own tells a person to back off or go away.",
+      "sources": [
+        {
+          "title": "na odwal się",
+          "publisher": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/na_odwal_si%C4%99",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "odwalić",
+          "publisher": "Wiktionary",
+          "url": "https://en.wiktionary.org/wiki/odwali%C4%87",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 91
+    },
+    {
+      "id": "c13-s3",
+      "section": "Signed for himself",
+      "speaker": null,
+      "excerpt": "Megan waves back from the door and turns into the corridor toward the stairs. Andrew sits ",
+      "chapter": 13,
+      "claim": "Arriva North East's route 28 runs from Middlesbrough bus station through Marton, Nunthorpe and Guisborough to Redcar and Marske, and the 28, 28A and 28B stop on Marton Road; the 28B runs to Stokesley.",
+      "sources": [
+        {
+          "title": "28 Middlesbrough - Guisborough - Redcar - Marske",
+          "publisher": "bustimes.org",
+          "url": "https://bustimes.org/services/28-middlesbrough-lingdale-2",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Middlesbrough Newlands Medical Centre (A), on Marton Road",
+          "publisher": "bustimes.org",
+          "url": "https://bustimes.org/stops/079073263A",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "28B Middlesbrough - Stokesley",
+          "publisher": "bustimes.org",
+          "url": "https://bustimes.org/services/28b-middlesbrough-stokesley",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 92
+    },
+    {
+      "id": "c13-s3-l13",
+      "section": "Signed for himself",
+      "speaker": "Ilona",
+      "excerpt": "Erin, the young woman who sat with you at the rest centre? Ask her, then. She can't go int",
+      "chapter": 13,
+      "claim": "In a real Home Office asylum interview, family members cannot come into the room, while a legal representative can. Since January 2025 the regulator of immigration advisers, the former Office of the Immigration Services Commissioner, has been called the Immigration Advice Authority. The enhanced review interview is fiction.",
+      "sources": [
+        {
+          "title": "Prepare for an asylum interview",
+          "publisher": "Citizens Advice",
+          "url": "https://www.citizensadvice.org.uk/immigration/asylum-and-refugees/prepare-for-asylum-interview/",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Claim asylum in the UK: Asylum interview",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/claim-asylum/asylum-interview",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "About us",
+          "publisher": "Immigration Advice Authority, GOV.UK",
+          "url": "https://www.gov.uk/government/organisations/immigration-advice-authority/about",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 93
+    },
+    {
+      "id": "c13-s5-l17",
+      "section": "Mr Bologa",
+      "speaker": "Erin",
+      "excerpt": "All right, now. Good evening, Mr Bologa. This interview is being recorded. For the record,",
+      "chapter": 13,
+      "claim": "In real Home Office asylum interviews the interview is recorded, the caseworker keeps an interview record, and the person interviewed receives a copy; an interpreter can be requested in advance.",
+      "sources": [
+        {
+          "title": "Claim asylum in the UK: Asylum interview",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/claim-asylum/asylum-interview",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Substantive Asylum Interview",
+          "publisher": "Right to Remain",
+          "url": "https://righttoremain.org.uk/asylum-navigation-board/substantive-asylum-interview/",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 94
+    },
+    {
+      "id": "c13-s6",
+      "section": "Firmă paravan",
+      "speaker": null,
+      "excerpt": "On the phone, Thunderbird shows the Recorder newsletter of 10 January in Romanian, and Scr",
+      "chapter": 13,
+      "claim": "Recorder is an independent Romanian investigative outlet founded in 2017 by four journalists and funded mostly by its audience. The newsletter, Datacor Integrare SRL and the portal contract are fiction.",
+      "sources": [
+        {
+          "title": "Romania's Recorder: Finding a Unique Revenue Model for Independent Media",
+          "publisher": "Global Investigative Journalism Network",
+          "url": "https://gijn.org/stories/romania-recorder-video-investigations-unique-revenue-model-independent-media/",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 95
+    },
+    {
+      "id": "c13-s6",
+      "section": "Firmă paravan",
+      "speaker": null,
+      "excerpt": "On the phone, Thunderbird shows the Recorder newsletter of 10 January in Romanian, and Scr",
+      "chapter": 13,
+      "claim": "Thunderbird for Android, built on K-9 Mail, was released by the Thunderbird project on 30 October 2024 and is available on Google Play and F-Droid. ScreenTranslator is an invented app.",
+      "sources": [
+        {
+          "title": "Thunderbird for Android 8.0 Takes Flight",
+          "publisher": "The Thunderbird Blog",
+          "url": "https://blog.thunderbird.net/2024/10/thunderbird-for-android-8-0-takes-flight/",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "thunderbird-android",
+          "publisher": "GitHub",
+          "url": "https://github.com/thunderbird/thunderbird-android",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 96
+    },
+    {
+      "id": "c13-s6-l4",
+      "section": "Firmă paravan",
+      "speaker": "Erin",
+      "excerpt": "It didn't need a boat. Give friends of the government public money in a hurry, and you get",
+      "chapter": 13,
+      "claim": "On 12 January 2022 the High Court (Mrs Justice O'Farrell) found that the government's operation of the High Priority Lane, the \"VIP lane\" for PPE suppliers, breached the obligation of equal treatment and was unlawful, in a challenge brought by Good Law Project and EveryDoctor.",
+      "sources": [
+        {
+          "title": "R (Good Law Project and EveryDoctor) v Secretary of State for Health and Social Care [2022] EWHC 46 (TCC), approved judgment",
+          "publisher": "Monckton Chambers",
+          "url": "https://www.monckton.com/wp-content/uploads/2022/01/PPE-Good-Law-Project-226-291-292-419-Approved-Judgment.pdf",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Covid-19: Government's use of VIP lane for awarding PPE contracts was unlawful, says judge",
+          "publisher": "The BMJ",
+          "url": "https://www.bmj.com/content/376/bmj.o96.full",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 97
+    },
+    {
+      "id": "c14-s1-l18",
+      "section": "At the top of the page",
+      "speaker": "Ilona",
+      "excerpt": "The committee meets at two at the Heart in Redcar, and the public can sit at the back. Bea",
+      "chapter": 14,
+      "claim": "Redcar and Cleveland Borough Council meets at the Civic Centre on Ridley Street in Redcar, which opened in 2014 as part of a development called the \"Leisure and Community Heart\".",
+      "sources": [
+        {
+          "title": "Redcar and Cleveland Borough Council",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Redcar_and_Cleveland_Borough_Council",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 98
+    },
+    {
+      "id": "c14-s4-l15",
+      "section": "Cămara",
+      "speaker": "Cosmin",
+      "excerpt": "{ro:Ți-l trimit, și îl formatez întâi, să nu primești și tu mizeriile mele. Bateria o scot",
+      "chapter": 14,
+      "claim": "Import VAT is charged on gifts sent from abroad to Great Britain worth more than £39; Customs Duty may also be due above £135, and the delivery company collects the charges before handing over the parcel.",
+      "sources": [
+        {
+          "title": "Tax and customs for goods sent from abroad",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/goods-sent-from-abroad/tax-and-duty",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Duties and import VAT on gifts",
+          "publisher": "GOV.UK",
+          "url": "https://www.gov.uk/guidance/import-vat-and-customs-duty-on-gifts",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 99
+    },
+    {
+      "id": "c14-s5-l2",
+      "section": "Bulzeștii de Sus",
+      "speaker": "Cosmin",
+      "excerpt": "{ro:Microsoft a dat înapoi cu agenții de AI, dar au băgat alte chestii în loc. Acum ai un ",
+      "chapter": 14,
+      "claim": "The EURion constellation is a pattern of five small circles printed on many banknotes, and some colour photocopiers refuse to copy a page that carries it. Printers, scanners and image software use a separate banknote detector of their own.",
+      "sources": [
+        {
+          "title": "EURion constellation",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/EURion_constellation",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Software Detection of Currency",
+          "publisher": "Steven J. Murdoch",
+          "url": "https://murdoch.is/projects/currency/",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 100
+    },
+    {
+      "id": "c14-s5-l10",
+      "section": "Bulzeștii de Sus",
+      "speaker": "Cosmin",
+      "excerpt": "{ro:Da, l-au făcut gratuit, și Microsoft s-a lăudat că a ajuns la zero pirați, ceea ce e u",
+      "chapter": 14,
+      "claim": "Microsoft has described Windows as the \"socket\" for its Microsoft 365 subscriptions, and commentators note that it already gives Windows away in many ways, selling apps and subscriptions even on unactivated copies. A fully free Windows is part of the story's 2036.",
+      "sources": [
+        {
+          "title": "Windows is the 'socket' for Microsoft subscriptions, CEO says",
+          "publisher": "PCWorld",
+          "url": "https://www.pcworld.com/article/694088/nadella-windows-is-the-socket-for-subscriptions.html",
+          "authors": "Mark Hachman",
+          "date": "27 April 2022",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Why Isn't Windows Free?",
+          "publisher": "How-To Geek",
+          "url": "https://www.howtogeek.com/why-isnt-windows-free/",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 101
+    },
+    {
+      "id": "c14-s5-l12",
+      "section": "Bulzeștii de Sus",
+      "speaker": "Cosmin",
+      "excerpt": "{ro:L-am ținut pe Solaris 11.4 până anul trecut. E înghețat la versiunea aia din 2018, și ",
+      "chapter": 14,
+      "claim": "Oracle froze Solaris at version 11.4 in 2018, with continuous updates since, and in January 2024 extended paid Extended Support for Solaris 11.4 from 2034 to 2037.",
+      "sources": [
+        {
+          "title": "Oracle quietly extends Solaris 11.4 support until 2037",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/software/2024/01/29/oracle-quietly-extends-solaris-114-support-until-2037/1204996",
+          "date": "29 January 2024",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Solaris 11.4 support available until at least 2037",
+          "publisher": "c0t0d0s0.org",
+          "url": "https://www.c0t0d0s0.org/blog/solaris2037.html",
+          "authors": "Joerg Moellenkamp",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 102
+    },
+    {
+      "id": "c14-s5-l14",
+      "section": "Bulzeștii de Sus",
+      "speaker": "Cosmin",
+      "excerpt": "{ro:Pentru ZFS. Pe FreeBSD e în sistemul de bază, iar pe Debian e în contrib și se compile",
+      "chapter": 14,
+      "claim": "ZFS is under the CDDL and the Linux kernel under the GPLv2, so Debian ships ZFS on Linux in contrib as source only, built on the user's machine with DKMS; Ubuntu ships pre-built modules, which Debian's blog calls something considered to be a GPL violation.",
+      "sources": [
+        {
+          "title": "ZFS comes to Debian, thanks to licensing workaround",
+          "publisher": "The Register",
+          "url": "https://www.theregister.com/software/2016/05/16/zfs-comes-to-debian-thanks-to-licensing-workaround/434646",
+          "date": "16 May 2016",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "What does it mean that ZFS is included in Debian?",
+          "publisher": "Bits from Debian",
+          "url": "https://publicity-team.pages.debian.net/bits/2016/05/what-does-it-mean-that-zfs-is-in-debian.html",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 103
+    },
+    {
+      "id": "c14-s5-l26",
+      "section": "Bulzeștii de Sus",
+      "speaker": "Cosmin",
+      "excerpt": "{ro:Ministerul a făcut un vot online pentru nume, și a câștigat \"Sistemul Pneumatic Fărăde",
+      "chapter": 14,
+      "claim": "SIRUTA is the official classification of Romania's towns and villages, maintained by the National Institute of Statistics, which gives each of them a six-digit code: five digits that identify it and a check digit.",
+      "sources": [
+        {
+          "title": "SIRUTA: a library for the Romanian SIRUTA database",
+          "publisher": "GitHub (strainu/SIRUTA)",
+          "url": "https://github.com/strainu/SIRUTA",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 104
+    },
+    {
+      "id": "c14-s5-l34",
+      "section": "Bulzeștii de Sus",
+      "speaker": "Cosmin",
+      "excerpt": "{ro:Firma de casă n-avea traducător, așa că a dat lucrarea mai departe unui subcontractor ",
+      "chapter": 14,
+      "claim": "The Romanian keyboard standard SR 13392:2004 uses ș and ț with a comma below; the old Windows keyboard, called \"Romanian (Legacy)\" from Vista on, typed the cedilla letters ş and ţ in their place.",
+      "sources": [
+        {
+          "title": "Romanian keyboard layout",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Romanian_keyboard_layout",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 105
+    },
+    {
+      "id": "c14-s6",
+      "section": "Kluis",
+      "speaker": null,
+      "excerpt": "At 18:31, Andrew's phone vibrates on the desk in room 114 with a message from Cosmin, sayi",
+      "chapter": 14,
+      "claim": "FreedomBox runs on Debian; its web interface, FreedomBox Service (Plinth), is free software under the GNU AGPL 3 or later, and its logo, by Robert Martinez for the FreedomBox Foundation, is under the GPL 3 or later. The Machines page and the notes are invented.",
+      "sources": [
+        {
+          "title": "FreedomBox Service (Plinth), README",
+          "publisher": "FreedomBox team, Debian Salsa",
+          "url": "https://salsa.debian.org/freedombox-team/freedombox/-/raw/main/README.md",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "debian/copyright",
+          "publisher": "FreedomBox team, Debian Salsa",
+          "url": "https://salsa.debian.org/freedombox-team/freedombox/-/raw/main/debian/copyright",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 106
+    },
+    {
+      "id": "c14-s7",
+      "section": "Saturday the 16th",
+      "speaker": null,
+      "excerpt": "Andrew eats the two sandwiches he bought at lunch at the desk, with the laptop pushed back",
+      "chapter": 14,
+      "claim": "Leipziger Wohnungs- und Baugesellschaft mbH (LWB) is the municipal housing company of Leipzig. At the end of 2025 it had 37,129 flats, about a tenth of the city's housing.",
+      "sources": [
+        {
+          "title": "Wohnungsmarkt: LWB will mehr als 2.000 neue Wohnungen in Leipzig bauen",
+          "publisher": "Volksstimme (dpa)",
+          "url": "https://www.volksstimme.de/panorama/lwb-will-mehr-als-2-000-neue-wohnungen-in-leipzig-bauen-4257523",
+          "opened": true,
+          "accessed": "26-12-2026"
+        },
+        {
+          "title": "Impressum",
+          "publisher": "LWB",
+          "url": "https://lwb.de/impressum/",
+          "opened": true,
+          "accessed": "26-12-2026"
+        }
+      ],
+      "n": 107
+    },
+    {
+      "id": "c15-s1",
+      "section": "Arbeitsvertrag",
+      "speaker": null,
+      "excerpt": "Andrew clicks Posteingang. Inside the folder, the backup has kept the mailbox the way the ",
+      "chapter": 15,
+      "claim": "A Maildir mailbox keeps its messages as files in three subfolders: tmp for messages being delivered, new for those no mail program has seen, and cur for those already seen. A file name joins the time, a process identifier and the host name with full stops, and a message in cur gains a suffix after a colon: \"2,\" and its flags, such as S for seen.",
+      "sources": [
+        {
+          "title": "Maildir",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maildir",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 108
+    },
+    {
+      "id": "c15-s2-l1",
+      "section": "Fee to pay",
+      "speaker": "Dawn",
+      "excerpt": "The postman came this morning with a parcel for you from Romania, but he couldn't leave it",
+      "chapter": 15,
+      "claim": "For items posted from outside the UK, Royal Mail pays HMRC any import VAT and Customs Duty, sends the recipient a Fee to Pay card or letter, and adds a customs handling fee of £8 on Royal Mail products. The fee can be paid online with a UK debit or credit card or PayPal.",
+      "sources": [
+        {
+          "title": "Pay a fee",
+          "publisher": "Royal Mail",
+          "url": "https://www.royalmail.com/receiving-mail/pay-a-fee",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 109
+    },
+    {
+      "id": "c15-s2",
+      "section": "Fee to pay",
+      "speaker": null,
+      "excerpt": "He clears the desk, sets the Legion beside his laptop and plugs its charger into the socke",
+      "chapter": 15,
+      "claim": "Openbox, a stacking window manager for the X Window System, gives the desktop a root menu that opens on a right click, and keeps its settings in two files, menu.xml and rc.xml.",
+      "sources": [
+        {
+          "title": "Openbox",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Openbox",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 110
+    },
+    {
+      "id": "c16-s1-l84",
+      "section": "Căpușarea",
+      "speaker": "Andrew",
+      "excerpt": "No, the one from the login screen of Windows 95. I would also eat the help button because ",
+      "chapter": 16,
+      "claim": "The \"printer hack\" of Windows 95: from the ? button and Cancel on the logon prompt, Print Topic, the colour printer driver's Help and its File > Open dialog lead to My Computer, and the user is let in as the default nameless user, even with Cancel disabled.",
+      "sources": [
+        {
+          "title": "Reproducing the printer hack of Windows 95",
+          "authors": "David Polakovic",
+          "publisher": "dpolakovic.space",
+          "date": "12 April 2024",
+          "url": "https://dpolakovic.space/blogs/windows-95-printer-hack",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 111
+    },
+    {
+      "id": "c16-s1-l86",
+      "section": "Căpușarea",
+      "speaker": "Andrew",
+      "excerpt": "It logs you in as default user, the login screen being cosmetic, loading your networked co",
+      "chapter": 16,
+      "claim": "By default Windows 9x does not require a valid network user name and password before letting a user past the logon prompt to the local computer; pressing Cancel is enough. A system policy or the MustBeValidated registry value makes network validation compulsory.",
+      "sources": [
+        {
+          "title": "Require Windows 98 Clients to Logon to the Domain",
+          "authors": "Daniel Petri",
+          "publisher": "Petri IT Knowledgebase",
+          "date": "8 January 2009",
+          "url": "https://petri.com/require_windows_98_clients_to_logon_to_the_domain/",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 112
+    },
+    {
+      "id": "c16-s1-l98",
+      "section": "Căpușarea",
+      "speaker": "Andrew",
+      "excerpt": "Yes, it didn't understand that Windows 95 is not a system designed or even claiming to be ",
+      "chapter": 16,
+      "claim": "Microsoft's Windows 95 Resource Kit says that logon validation controls only access to network resources, not access to running Windows 95, that Windows 95 security cannot stop a user starting the computer in Safe Mode or from a floppy disk, and that Windows NT should be the sole operating system where complete user validation is required.",
+      "sources": [
+        {
+          "title": "Configuring Network Logon",
+          "publisher": "Microsoft, Windows 95 Resource Kit (MSDN archive)",
+          "url": "https://techshelps.github.io/MSDN/DNWIN95/HTML/S638E.HTM",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 113
+    },
+    {
+      "id": "c16-s1",
+      "section": "Căpușarea",
+      "speaker": null,
+      "excerpt": "They walk south along Linthorpe Road, where the shops give way to rows of terraced houses,",
+      "chapter": 16,
+      "claim": "Albert Park lies on the east side of Linthorpe Road, about 1.5 km south of the town centre. Its main entrance has a forecourt with the war memorial of 1922, a cenotaph, in line with the gates, and the Dorman Museum on its south side; a central avenue of trees runs east to Lower Lake, along the eastern side of the park. The council locks the gates at 5pm.",
+      "sources": [
+        {
+          "title": "Albert Park",
+          "publisher": "Historic England, National Heritage List for England (1000646)",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000646",
+          "opened": true,
+          "accessed": "28-12-2026"
+        },
+        {
+          "title": "Albert Park",
+          "publisher": "Middlesbrough Council",
+          "url": "https://www.middlesbrough.gov.uk/leisure-culture-and-parks/parks-and-green-spaces/albert-park/",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 114
+    },
+    {
+      "id": "c17-s1-l18",
+      "section": "Continued eligibility",
+      "speaker": "Ilona",
+      "excerpt": "I did. I asked on the fourteenth of January for the guidance and the matching rules. They ",
+      "chapter": 17,
+      "claim": "Section 31(1)(e) of the Freedom of Information Act 2000 makes information exempt if its disclosure would, or would be likely to, prejudice the operation of the immigration controls.",
+      "sources": [
+        {
+          "title": "Freedom of Information Act 2000, section 31",
+          "publisher": "legislation.gov.uk",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/31",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 115
+    },
+    {
+      "id": "c17-s1-l20",
+      "section": "Continued eligibility",
+      "speaker": "Ilona",
+      "excerpt": "It is, and they must weigh that. Their letter says they weighed it, and the public interes",
+      "chapter": 17,
+      "claim": "Section 31 is not among the absolute exemptions listed in section 2(3), so information under it is withheld only where, in all the circumstances, the public interest in maintaining the exemption outweighs the public interest in disclosing it (section 2(2)(b)).",
+      "sources": [
+        {
+          "title": "Freedom of Information Act 2000, section 2",
+          "publisher": "legislation.gov.uk",
+          "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/2",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 116
+    },
+    {
+      "id": "c17-s1-l20",
+      "section": "Continued eligibility",
+      "speaker": "Ilona",
+      "excerpt": "It is, and they must weigh that. Their letter says they weighed it, and the public interes",
+      "chapter": 17,
+      "claim": "The Freedom of Information Code of Practice, issued under section 45 of the Act, says the target date for responding to an internal review should normally be within 20 working days of receipt (paragraph 5.4), with best practice no more than a further 20 working days for complex reviews (5.5).",
+      "sources": [
+        {
+          "title": "Freedom of Information Code of Practice (4 July 2018)",
+          "publisher": "Cabinet Office, GOV.UK",
+          "url": "https://assets.publishing.service.gov.uk/media/5bacc7eb40f0b62dbe5321ba/CoP_FOI_Code_of_Practice_-_Minor_Amendments_20180926_.pdf",
+          "opened": true,
+          "accessed": "28-12-2026"
+        }
+      ],
+      "n": 117
+    }
+  ],
+  "credits": [
+    {
+      "what": "Map data, Fundeni maps",
+      "title": "OpenStreetMap contributors, Overpass export",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL"
+    },
+    {
+      "what": "Bucharest street register",
+      "title": "BucharestOpenData RealTimeMap, nomenclator martie 2024",
+      "url": "https://github.com/BucharestOpenData/RealTimeMap"
+    },
+    {
+      "what": "Sector boundaries",
+      "title": "rpetre/uat-geojson",
+      "url": "https://github.com/rpetre/uat-geojson"
+    },
+    {
+      "what": "Handwriting font, Megan's notepad",
+      "title": "Gochi Hand, Juan Pablo del Peral",
+      "url": "https://github.com/fontsource/font-files/tree/main/fonts/google/gochi-hand",
+      "licence": "SIL Open Font License 1.1"
+    },
+    {
+      "what": "Handwriting font, Beatriz's note",
+      "title": "Reenie Beanie, James Grieshaber",
+      "url": "https://github.com/fontsource/font-files/tree/main/fonts/google/reenie-beanie",
+      "licence": "SIL Open Font License 1.1"
+    },
+    {
+      "what": "Handwriting font",
+      "title": "Caveat, The Caveat Project Authors",
+      "url": "https://github.com/googlefonts/caveat",
+      "licence": "SIL Open Font License 1.1"
+    },
+    {
+      "what": "FreedomBox logo, chapter 14",
+      "title": "FreedomBox logo, Robert Martinez, FreedomBox Foundation",
+      "url": "https://github.com/freedombox/FreedomBox/tree/main/doc/visual_design",
+      "licence": "GPL-3.0-or-later"
+    },
+    {
+      "what": "Document font",
+      "title": "Liberation Serif, Red Hat",
+      "url": "https://github.com/liberationfonts/liberation-fonts",
+      "licence": "SIL Open Font License 1.1"
+    }
+  ]
+}
